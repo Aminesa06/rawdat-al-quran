@@ -1,3 +1,5 @@
+import '../config/supabase_config.dart';
+
 /// ثوابت التطبيق الرسمية لمدرسة روضة القرآن.
 abstract final class AppConstants {
   static const String schoolName = 'مدرسة روضة القرآن';
@@ -8,7 +10,6 @@ abstract final class AppConstants {
   static const int quranTotalPages = 604;
   static const String quranRiwaya = 'ورش عن نافع';
 
-  /// تُمرّر عبر --dart-define عند البناء ولا تُخزّن أي مفاتيح سرية (Service Role) في التطبيق.
-  static const String supabaseUrl = String.fromEnvironment('SUPABASE_URL');
-  static const String supabaseAnonKey = String.fromEnvironment('SUPABASE_ANON_KEY');
+  static const String supabaseUrl = SupabaseConfig.url;
+  static const String supabaseAnonKey = SupabaseConfig.anonKey;
 }

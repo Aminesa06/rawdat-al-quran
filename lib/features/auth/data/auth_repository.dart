@@ -108,7 +108,8 @@ class AuthRepository {
             .from('profiles')
             .select()
             .eq('id', currentUser.id)
-            .maybeSingle();
+            .maybeSingle()
+            .timeout(const Duration(seconds: 5));
 
         if (profileRow == null) {
           await signOut();

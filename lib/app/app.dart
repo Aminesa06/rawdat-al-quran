@@ -33,6 +33,10 @@ class _RawdatAlQuranAppState extends ConsumerState<RawdatAlQuranApp>
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.paused) {
+      ref.read(seasonalLogoProvider.notifier).applyCurrentIcon();
+      return;
+    }
     if (state == AppLifecycleState.resumed &&
         ref.read(authControllerProvider).status == AuthStatus.authenticated) {
       ref.read(seasonalLogoProvider.notifier).refreshForAuthenticatedUser();

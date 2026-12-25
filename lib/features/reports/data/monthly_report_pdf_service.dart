@@ -229,13 +229,14 @@ class MonthlyReportPdfService {
             required List<List<String>> rows,
             int nameColumn = 0,
             Map<int, pw.TableColumnWidth>? columnWidths,
-            pw.TextDirection tableDirection = pw.TextDirection.ltr}) =>
+            pw.TextDirection tableDirection = pw.TextDirection.rtl}) =>
         pw.TableHelper.fromTextArray(
             headers: headers,
             columnWidths: columnWidths,
             headerDirection: pw.TextDirection.rtl,
             data: rows,
             tableDirection: tableDirection,
+            cellDirection: pw.TextDirection.rtl,
             headerDecoration: pw.BoxDecoration(color: primary),
             headerStyle: pw.TextStyle(
                 color: PdfColors.white,

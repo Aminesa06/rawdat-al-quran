@@ -952,6 +952,27 @@ class LocalDatabase {
       whereArgs: [operationId, SyncQueueStatus.failed.dbValue, sessionUserId],
     );
   }
+
+  Future<int> retryBlockedSyncQueueOperation(
+      {required String operationId, required String sessionUserId}) async {
+    if (sessionUserId.trim().isEmpty) return 0;
+    final db = await database;
+    return db.update(
+      'sync_queue',
+      {
+        'status': SyncQueueStatus.pending.dbValue,
+        'retry_count': 0,
+        'started_at': null,
+        'next_retry_at': null,
+        'last_attempt_at': null,
+        'last_error': null,
+        'failure_code': null,
+        'completed_at': null,
+      },
+      where: 'operation_id = ? AND status = ? AND session_user_id = ?',
+      whereArgs: [operationId, SyncQueueStatus.blocked.dbValue, sessionUserId],
+    );
+  }
 }
 
 final localDatabaseProvider = Provider<LocalDatabase>((ref) {

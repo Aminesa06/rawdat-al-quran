@@ -18,6 +18,9 @@ abstract interface class SyncQueueRepository {
   Future<int> retryFailed(
       {required String operationId, required String sessionUserId});
 
+  Future<int> retryBlocked(
+      {required String operationId, required String sessionUserId});
+
   Future<int> updateAttempt({
     required String operationId,
     required String sessionUserId,

@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
@@ -71,11 +72,24 @@ class SeasonalLogoController extends StateNotifier<SeasonalLogo> {
 
   void setLogo(SeasonalLogo logo) => state = logo;
 
-  Future<void> loadCached() async => state = await _service.readCached();
+  static const _iconChannel = MethodChannel('rawdat_al_quran/seasonal_icon');
+
+  Future<void> loadCached() async {
+    state = await _service.readCached();
+    await applyCurrentIcon();
+  }
 
   Future<void> refreshForAuthenticatedUser() async {
     final logo = await _service.refreshFromRemote();
-    if (logo != null) state = logo;
+    if (logo != null && logo != state) state = logo;
+  }
+
+  Future<void> applyCurrentIcon() async {
+    try {
+      await _iconChannel.invokeMethod('setSeasonalIcon', {'logo': state.name});
+    } catch (_) {
+      // Icon switching is best effort and must not block the app.
+    }
   }
 }
 

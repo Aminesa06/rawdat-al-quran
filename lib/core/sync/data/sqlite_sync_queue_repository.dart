@@ -50,6 +50,15 @@ class SqliteSyncQueueRepository implements SyncQueueRepository {
   }
 
   @override
+  Future<int> retryBlocked(
+      {required String operationId, required String sessionUserId}) {
+    return _database.retryBlockedSyncQueueOperation(
+      operationId: operationId,
+      sessionUserId: sessionUserId,
+    );
+  }
+
+  @override
   Future<int> updateAttempt({
     required String operationId,
     required String sessionUserId,

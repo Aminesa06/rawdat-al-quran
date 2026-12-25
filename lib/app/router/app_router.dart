@@ -35,12 +35,14 @@ import '../../features/staff/presentation/staff_form_screen.dart';
 import '../../features/students/presentation/student_form_screen.dart';
 import '../../features/students/presentation/student_profile_screen.dart';
 import '../../features/students/presentation/students_list_screen.dart';
+import '../../core/sync/presentation/sync_blocked_screen.dart';
 
 abstract final class AppRoutes {
   static const String splash = '/splash';
   static const String login = '/login';
   static const String maintenance = '/maintenance';
   static const String updateRequired = '/update-required';
+  static const String blockedSync = '/sync/blocked';
   static const String adminHome = '/admin';
   static const String mainSupervisorHome = '/main-supervisor';
   static const String secondarySupervisorHome = '/secondary-supervisor';
@@ -343,6 +345,8 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         return location == AppRoutes.login ? null : AppRoutes.login;
       }
 
+      if (location == AppRoutes.blockedSync) return null;
+
       final role = authState.profile?.role;
       if (role == null) {
         return location == AppRoutes.login ? null : AppRoutes.login;
@@ -408,6 +412,10 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.updateRequired,
         builder: (context, state) => const AppUpdateRequiredScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.blockedSync,
+        builder: (context, state) => const SyncBlockedScreen(),
       ),
       _buildRoleShell(
         role: UserRole.admin,

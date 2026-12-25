@@ -10,15 +10,37 @@ import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
 import java.io.IOException
 import android.util.Base64
+import android.content.ComponentName
+import android.content.pm.PackageManager
 
 class MainActivity : FlutterActivity() {
     private val channelName = "rawdat_al_quran/file_access"
+    private val seasonalChannelName = "rawdat_al_quran/seasonal_icon"
     private var pendingResult: MethodChannel.Result? = null
     private var pendingContent: String? = null
     private var pendingMode: String? = null
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, seasonalChannelName).setMethodCallHandler { call, result ->
+            if (call.method != "setSeasonalIcon") {
+                result.notImplemented()
+                return@setMethodCallHandler
+            }
+            val alias = when (call.argument<String>("logo")) {
+                "ramadan" -> ".RamadanLauncher"
+                "eid" -> ".EidLauncher"
+                else -> ".NormalLauncher"
+            }
+            val aliases = listOf(".NormalLauncher", ".RamadanLauncher", ".EidLauncher")
+            val packageManager = packageManager
+            val target = ComponentName(this, "$packageName$alias")
+            packageManager.setComponentEnabledSetting(target, PackageManager.COMPONENT_ENABLED_STATE_ENABLED, PackageManager.DONT_KILL_APP)
+            aliases.filter { it != alias }.forEach {
+                packageManager.setComponentEnabledSetting(ComponentName(this, "$packageName$it"), PackageManager.COMPONENT_ENABLED_STATE_DISABLED, PackageManager.DONT_KILL_APP)
+            }
+            result.success(true)
+        }
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, channelName).setMethodCallHandler { call, result ->
             if (pendingResult != null) {
                 result.error("BUSY", "عملية ملف أخرى قيد التنفيذ", null)

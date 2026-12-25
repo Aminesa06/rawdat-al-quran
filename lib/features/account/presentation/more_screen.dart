@@ -7,6 +7,8 @@ import '../../../app/theme/app_spacing.dart';
 import '../../../app/theme/app_typography.dart';
 import '../../auth/domain/user_profile.dart';
 import '../../auth/presentation/auth_controller.dart';
+import '../../../core/database/local_database.dart';
+import '../../../core/sync/domain/sync_queue_operation.dart';
 
 bool canAccessRestrictedMore(UserRole? role) =>
     role == UserRole.admin || role == UserRole.mainSupervisor;
@@ -31,12 +33,22 @@ class MoreScreen extends ConsumerWidget {
   }
 
   Future<void> _confirmSignOut(BuildContext context, WidgetRef ref) async {
+    final userId = ref.read(authControllerProvider).profile?.id;
+    var queuedCount = 0;
+    if (userId != null) {
+      final rows = await ref.read(localDatabaseProvider).readSyncQueue(
+        statuses: SyncQueueStatus.values.map((status) => status.dbValue),
+        sessionUserId: userId,
+      );
+      queuedCount = rows.length;
+    }
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
         title: const Text('تسجيل الخروج'),
-        content:
-            const Text('هل أنت متأكد من رغبتك في تسجيل الخروج من التطبيق؟'),
+        content: Text(queuedCount == 0
+            ? 'هل أنت متأكد من رغبتك في تسجيل الخروج من التطبيق؟'
+            : 'لديك $queuedCount عملية غير مرسلة. ستبقى محفوظة لهذا الحساب ولن تُرسل إلا عند دخوله مجدداً. هل تريد المتابعة؟'),
         actions: [
           TextButton(
             onPressed: () => Navigator.of(ctx).pop(false),

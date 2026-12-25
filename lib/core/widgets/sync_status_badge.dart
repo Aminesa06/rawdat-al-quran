@@ -12,10 +12,12 @@ enum SyncBadgeStatus {
 class SyncStatusBadge extends StatelessWidget {
   const SyncStatusBadge({
     required this.status,
+    this.onTap,
     super.key,
   });
 
   final SyncBadgeStatus status;
+  final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) {
@@ -25,7 +27,10 @@ class SyncStatusBadge extends StatelessWidget {
       SyncBadgeStatus.failed => ('تعذرت', AppColors.error, Icons.cloud_off_outlined),
     };
 
-    return Container(
+    return InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(16),
+      child: Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
       decoration: BoxDecoration(
         color: color.withValues(alpha: 0.12),
@@ -42,6 +47,7 @@ class SyncStatusBadge extends StatelessWidget {
             style: AppTypography.label.copyWith(color: color, fontSize: 12),
           ),
         ],
+      ),
       ),
     );
   }

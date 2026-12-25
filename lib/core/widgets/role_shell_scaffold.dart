@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../app/theme/app_colors.dart';
 import '../sync/application/sync_queue_providers.dart';
@@ -7,6 +8,8 @@ import '../../features/auth/presentation/auth_controller.dart';
 import '../../features/auth/domain/user_profile.dart';
 import 'sync_status_badge.dart';
 import '../services/app_update_service.dart';
+import '../database/local_database.dart';
+import '../sync/domain/sync_queue_operation.dart';
 
 class RoleNavItem {
   const RoleNavItem({
@@ -42,7 +45,7 @@ List<RoleNavItem> navItemsForRole(UserRole role) {
           activeIcon: Icons.groups,
         ),
         RoleNavItem(
-          label: 'المؤطرون و المشرفون',
+          label: 'التأطير',
           icon: Icons.business_center_outlined,
           activeIcon: Icons.business_center,
         ),
@@ -151,13 +154,43 @@ class RoleShellScaffold extends ConsumerWidget {
         actions: [
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 8),
-            child: Center(child: SyncStatusBadge(status: resolvedSyncStatus)),
+            child: Center(
+              child: SyncStatusBadge(
+                status: resolvedSyncStatus,
+                onTap: () => context.push('/sync/blocked'),
+              ),
+            ),
           ),
           IconButton(
             tooltip: 'تسجيل الخروج',
             icon: const Icon(Icons.logout),
-            onPressed: () =>
-                ref.read(authControllerProvider.notifier).signOut(),
+            onPressed: () async {
+              final userId = ref.read(authControllerProvider).profile?.id;
+              var count = 0;
+              if (userId != null) {
+                count = (await ref.read(localDatabaseProvider).readSyncQueue(
+                  statuses: SyncQueueStatus.values.map((s) => s.dbValue),
+                  sessionUserId: userId,
+                )).length;
+              }
+              if (!context.mounted) return;
+              final confirmed = await showDialog<bool>(
+                context: context,
+                builder: (dialogContext) => AlertDialog(
+                  title: const Text('تسجيل الخروج'),
+                  content: Text(count == 0
+                      ? 'هل أنت متأكد من رغبتك في تسجيل الخروج؟'
+                      : 'لديك $count عملية غير مرسلة. ستبقى مرتبطة بهذا الحساب ولن تُرسل إلا عند دخوله مجدداً.'),
+                  actions: [
+                    TextButton(onPressed: () => Navigator.pop(dialogContext, false), child: const Text('إلغاء')),
+                    ElevatedButton(onPressed: () => Navigator.pop(dialogContext, true), child: const Text('تسجيل الخروج')),
+                  ],
+                ),
+              );
+              if (confirmed == true && context.mounted) {
+                await ref.read(authControllerProvider.notifier).signOut();
+              }
+            },
           ),
           if (actions != null) ...actions!,
         ],
