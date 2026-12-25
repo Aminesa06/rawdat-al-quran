@@ -230,13 +230,14 @@ class MonthlyReportPdfService {
             int nameColumn = 0,
             Map<int, pw.TableColumnWidth>? columnWidths,
             pw.TextDirection tableDirection = pw.TextDirection.rtl}) =>
-        pw.TableHelper.fromTextArray(
+         pw.Directionality(
+           textDirection: tableDirection,
+           child: pw.TableHelper.fromTextArray(
             headers: headers,
             columnWidths: columnWidths,
             headerDirection: pw.TextDirection.rtl,
             data: rows,
             tableDirection: tableDirection,
-            cellDirection: pw.TextDirection.rtl,
             headerDecoration: pw.BoxDecoration(color: primary),
             headerStyle: pw.TextStyle(
                 color: PdfColors.white,
@@ -254,7 +255,7 @@ class MonthlyReportPdfService {
             rowDecoration: pw.BoxDecoration(color: light),
             oddRowDecoration: const pw.BoxDecoration(color: PdfColors.white),
             border: pw.TableBorder.all(color: border, width: .5),
-            headerAlignment: pw.Alignment.center);
+             headerAlignment: pw.Alignment.center));
 
     String percent(double? v) =>
         v == null ? '-' : '${(v * 100).toStringAsFixed(1)}%';

@@ -386,6 +386,11 @@ class _FakeRepository implements SyncQueueRepository {
       0;
 
   @override
+  Future<int> retryBlocked(
+          {required String operationId, required String sessionUserId}) async =>
+      0;
+
+  @override
   Future<int> updateAttempt(
           {required String operationId,
           required String sessionUserId,

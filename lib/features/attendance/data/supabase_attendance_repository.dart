@@ -62,7 +62,7 @@ class SupabaseAttendanceRepository implements AttendanceRepository {
           .map((e) => AttendanceRecord.fromJson(e as Map<String, dynamic>))
           .toList(growable: false);
       await _cacheAttendance(sessionId, records);
-      return _readCachedAttendance(sessionId);
+      return await _readCachedAttendance(sessionId);
     } on PostgrestException {
       rethrow;
     } catch (_) {
