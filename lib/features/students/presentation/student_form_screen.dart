@@ -145,6 +145,7 @@ class _StudentFormScreenState extends ConsumerState<StudentFormScreen> {
       }
 
       ref.invalidate(studentsListProvider);
+      ref.invalidate(studentsForGroupProvider);
       if (!mounted) return;
       context.pop();
     } on OfflineOperationException catch (e) {

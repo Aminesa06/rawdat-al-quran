@@ -233,6 +233,7 @@ class StudentProfileScreen extends ConsumerWidget {
         targetGroups: targetGroups,
         onSuccess: () {
           ref.invalidate(studentsListProvider);
+          ref.invalidate(studentsForGroupProvider);
           ref.invalidate(studentTransfersProvider(student.id));
           ref.invalidate(studentHistoryProvider(student.id));
         },
@@ -1390,6 +1391,7 @@ Future<void> _showToggleActiveDialog({
 
   if (result == true && context.mounted) {
     ref.invalidate(studentsListProvider);
+    ref.invalidate(studentsForGroupProvider);
     ref.invalidate(studentHistoryProvider(student.id));
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
@@ -1532,12 +1534,15 @@ Future<void> _showDeletePermanentlyDialog({
 
   if (deleted == true && context.mounted) {
     ref.invalidate(studentsListProvider);
+    ref.invalidate(studentsForGroupProvider);
     ref.invalidate(studentTransfersProvider(student.id));
     ref.invalidate(studentHistoryProvider(student.id));
     ScaffoldMessenger.of(context).showSnackBar(
       const SnackBar(content: Text('تم حذف الطالب نهائياً.')),
     );
-    GoRouter.maybeOf(context)?.go('/students');
+    GoRouter.maybeOf(context)?.go(
+      '${AppRoutes.homeForRole(actor.role)}/students',
+    );
   }
 }
 
