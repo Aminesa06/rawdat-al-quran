@@ -1,0 +1,58 @@
+name: rawdat_al_quran
+description: "تطبيق إدارة مدرسة روضة القرآن (صدقة جارية للشيخ موسى عڨاڨنة رحمه الله)"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management & Routing
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.6.2
+
+  # Backend (Supabase)
+  supabase_flutter: ^2.8.2
+  mobile_scanner: ^7.5.1
+
+  # Local Offline Storage (SQLite)
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  flutter_secure_storage: ^9.2.2
+  package_info_plus: ^8.3.0
+  connectivity_plus: ^7.3.2
+
+  # UI & Typography
+  intl: ^0.20.3
+  url_launcher: ^6.3.1
+
+  # PDF Generation & Printing
+  pdf: ^3.11.1
+  printing: ^5.13.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  sqflite_common_ffi: 2.4.8
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: IBMPlexSansArabic
+      fonts:
+        - asset: assets/fonts/IBMPlexSansArabic-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/IBMPlexSansArabic-Bold.ttf
+          weight: 700
+  assets:
+    - assets/quran/
+    - assets/fonts/
+    - assets/images/logo.jpg
+    - assets/images/logo_ramadan.jpg
+    - assets/images/logo_eid.jpg

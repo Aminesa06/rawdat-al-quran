@@ -1,0 +1,6361 @@
+{
+  "source": "https://github.com/quran-center/quran-meta",
+  "package": "quran-meta",
+  "version": "7.1.0",
+  "riwaya": "Warsh",
+  "total_pages": 604,
+  "total_ayahs": 6214,
+  "total_surahs": 114,
+  "surahs": [
+    {
+      "number": 1,
+      "name_ar": "الفاتحة",
+      "name_ar_tashkeel": "الفَاتِحة",
+      "ayah_count": 7,
+      "start_page": 1,
+      "end_page": 1
+    },
+    {
+      "number": 2,
+      "name_ar": "البقرة",
+      "name_ar_tashkeel": "البَقَرَة",
+      "ayah_count": 285,
+      "start_page": 2,
+      "end_page": 49
+    },
+    {
+      "number": 3,
+      "name_ar": "آل عمران",
+      "name_ar_tashkeel": "آل عِمران",
+      "ayah_count": 200,
+      "start_page": 50,
+      "end_page": 76
+    },
+    {
+      "number": 4,
+      "name_ar": "النساء",
+      "name_ar_tashkeel": "النِّسَاء",
+      "ayah_count": 175,
+      "start_page": 77,
+      "end_page": 106
+    },
+    {
+      "number": 5,
+      "name_ar": "المائدة",
+      "name_ar_tashkeel": "المَائدة",
+      "ayah_count": 122,
+      "start_page": 106,
+      "end_page": 127
+    },
+    {
+      "number": 6,
+      "name_ar": "الأنعام",
+      "name_ar_tashkeel": "الأنعَام",
+      "ayah_count": 167,
+      "start_page": 128,
+      "end_page": 150
+    },
+    {
+      "number": 7,
+      "name_ar": "الأعراف",
+      "name_ar_tashkeel": "الأعرَاف",
+      "ayah_count": 206,
+      "start_page": 151,
+      "end_page": 176
+    },
+    {
+      "number": 8,
+      "name_ar": "الأنفال",
+      "name_ar_tashkeel": "الأنفَال",
+      "ayah_count": 76,
+      "start_page": 177,
+      "end_page": 186
+    },
+    {
+      "number": 9,
+      "name_ar": "التوبة",
+      "name_ar_tashkeel": "التوبَة",
+      "ayah_count": 130,
+      "start_page": 187,
+      "end_page": 207
+    },
+    {
+      "number": 10,
+      "name_ar": "يونس",
+      "name_ar_tashkeel": "يُونس",
+      "ayah_count": 109,
+      "start_page": 208,
+      "end_page": 221
+    },
+    {
+      "number": 11,
+      "name_ar": "هود",
+      "name_ar_tashkeel": "هُود",
+      "ayah_count": 121,
+      "start_page": 221,
+      "end_page": 235
+    },
+    {
+      "number": 12,
+      "name_ar": "يوسف",
+      "name_ar_tashkeel": "يُوسُف",
+      "ayah_count": 111,
+      "start_page": 235,
+      "end_page": 248
+    },
+    {
+      "number": 13,
+      "name_ar": "الرعد",
+      "name_ar_tashkeel": "الرَّعد",
+      "ayah_count": 44,
+      "start_page": 249,
+      "end_page": 255
+    },
+    {
+      "number": 14,
+      "name_ar": "إبراهيم",
+      "name_ar_tashkeel": "إبراهِيم",
+      "ayah_count": 54,
+      "start_page": 255,
+      "end_page": 261
+    },
+    {
+      "number": 15,
+      "name_ar": "الحجر",
+      "name_ar_tashkeel": "الحِجر",
+      "ayah_count": 99,
+      "start_page": 262,
+      "end_page": 267
+    },
+    {
+      "number": 16,
+      "name_ar": "النحل",
+      "name_ar_tashkeel": "النَّحل",
+      "ayah_count": 128,
+      "start_page": 267,
+      "end_page": 281
+    },
+    {
+      "number": 17,
+      "name_ar": "الإسراء",
+      "name_ar_tashkeel": "الإسرَاء",
+      "ayah_count": 110,
+      "start_page": 282,
+      "end_page": 293
+    },
+    {
+      "number": 18,
+      "name_ar": "الكهف",
+      "name_ar_tashkeel": "الكَهف",
+      "ayah_count": 105,
+      "start_page": 293,
+      "end_page": 304
+    },
+    {
+      "number": 19,
+      "name_ar": "مريم",
+      "name_ar_tashkeel": "مَريَم",
+      "ayah_count": 99,
+      "start_page": 305,
+      "end_page": 312
+    },
+    {
+      "number": 20,
+      "name_ar": "طه",
+      "name_ar_tashkeel": "طه",
+      "ayah_count": 134,
+      "start_page": 312,
+      "end_page": 321
+    },
+    {
+      "number": 21,
+      "name_ar": "الأنبياء",
+      "name_ar_tashkeel": "الأنبيَاء",
+      "ayah_count": 111,
+      "start_page": 322,
+      "end_page": 331
+    },
+    {
+      "number": 22,
+      "name_ar": "الحج",
+      "name_ar_tashkeel": "الحج",
+      "ayah_count": 76,
+      "start_page": 332,
+      "end_page": 341
+    },
+    {
+      "number": 23,
+      "name_ar": "المؤمنون",
+      "name_ar_tashkeel": "المؤمنُون",
+      "ayah_count": 119,
+      "start_page": 342,
+      "end_page": 349
+    },
+    {
+      "number": 24,
+      "name_ar": "النور",
+      "name_ar_tashkeel": "النور",
+      "ayah_count": 62,
+      "start_page": 350,
+      "end_page": 359
+    },
+    {
+      "number": 25,
+      "name_ar": "الفرقان",
+      "name_ar_tashkeel": "الفُرقَان",
+      "ayah_count": 77,
+      "start_page": 359,
+      "end_page": 366
+    },
+    {
+      "number": 26,
+      "name_ar": "الشعراء",
+      "name_ar_tashkeel": "الشعراء",
+      "ayah_count": 226,
+      "start_page": 367,
+      "end_page": 376
+    },
+    {
+      "number": 27,
+      "name_ar": "النمل",
+      "name_ar_tashkeel": "النَّمل",
+      "ayah_count": 95,
+      "start_page": 377,
+      "end_page": 385
+    },
+    {
+      "number": 28,
+      "name_ar": "القصص",
+      "name_ar_tashkeel": "القَصَص",
+      "ayah_count": 88,
+      "start_page": 385,
+      "end_page": 396
+    },
+    {
+      "number": 29,
+      "name_ar": "العنكبوت",
+      "name_ar_tashkeel": "العَنكبُوت",
+      "ayah_count": 69,
+      "start_page": 396,
+      "end_page": 404
+    },
+    {
+      "number": 30,
+      "name_ar": "الروم",
+      "name_ar_tashkeel": "الرُّوم",
+      "ayah_count": 59,
+      "start_page": 404,
+      "end_page": 410
+    },
+    {
+      "number": 31,
+      "name_ar": "لقمان",
+      "name_ar_tashkeel": "لُقمَان",
+      "ayah_count": 33,
+      "start_page": 411,
+      "end_page": 414
+    },
+    {
+      "number": 32,
+      "name_ar": "السجدة",
+      "name_ar_tashkeel": "السَّجدة",
+      "ayah_count": 30,
+      "start_page": 415,
+      "end_page": 417
+    },
+    {
+      "number": 33,
+      "name_ar": "الأحزاب",
+      "name_ar_tashkeel": "الأحزَاب",
+      "ayah_count": 73,
+      "start_page": 418,
+      "end_page": 427
+    },
+    {
+      "number": 34,
+      "name_ar": "سبإ",
+      "name_ar_tashkeel": "سَبإ",
+      "ayah_count": 54,
+      "start_page": 428,
+      "end_page": 434
+    },
+    {
+      "number": 35,
+      "name_ar": "فاطر",
+      "name_ar_tashkeel": "فَاطِر",
+      "ayah_count": 46,
+      "start_page": 434,
+      "end_page": 440
+    },
+    {
+      "number": 36,
+      "name_ar": "يس",
+      "name_ar_tashkeel": "يسٓ",
+      "ayah_count": 82,
+      "start_page": 440,
+      "end_page": 445
+    },
+    {
+      "number": 37,
+      "name_ar": "الصافات",
+      "name_ar_tashkeel": "الصَّافَات",
+      "ayah_count": 182,
+      "start_page": 446,
+      "end_page": 452
+    },
+    {
+      "number": 38,
+      "name_ar": "ص",
+      "name_ar_tashkeel": "صٓ",
+      "ayah_count": 86,
+      "start_page": 453,
+      "end_page": 458
+    },
+    {
+      "number": 39,
+      "name_ar": "الزمر",
+      "name_ar_tashkeel": "الزُّمَر",
+      "ayah_count": 72,
+      "start_page": 458,
+      "end_page": 467
+    },
+    {
+      "number": 40,
+      "name_ar": "غافر",
+      "name_ar_tashkeel": "غَافِر",
+      "ayah_count": 84,
+      "start_page": 467,
+      "end_page": 476
+    },
+    {
+      "number": 41,
+      "name_ar": "فصلت",
+      "name_ar_tashkeel": "فُصِّلَت",
+      "ayah_count": 53,
+      "start_page": 477,
+      "end_page": 482
+    },
+    {
+      "number": 42,
+      "name_ar": "الشورى",
+      "name_ar_tashkeel": "الشُّورى",
+      "ayah_count": 50,
+      "start_page": 483,
+      "end_page": 489
+    },
+    {
+      "number": 43,
+      "name_ar": "الزخرف",
+      "name_ar_tashkeel": "الزُّخرُف",
+      "ayah_count": 89,
+      "start_page": 489,
+      "end_page": 495
+    },
+    {
+      "number": 44,
+      "name_ar": "الدخان",
+      "name_ar_tashkeel": "الدُّخان",
+      "ayah_count": 56,
+      "start_page": 496,
+      "end_page": 498
+    },
+    {
+      "number": 45,
+      "name_ar": "الجاثية",
+      "name_ar_tashkeel": "الجاثِية",
+      "ayah_count": 36,
+      "start_page": 499,
+      "end_page": 502
+    },
+    {
+      "number": 46,
+      "name_ar": "الأحقاف",
+      "name_ar_tashkeel": "الأحقَاف",
+      "ayah_count": 34,
+      "start_page": 502,
+      "end_page": 506
+    },
+    {
+      "number": 47,
+      "name_ar": "محمد",
+      "name_ar_tashkeel": "مُحمد",
+      "ayah_count": 39,
+      "start_page": 507,
+      "end_page": 510
+    },
+    {
+      "number": 48,
+      "name_ar": "الفتح",
+      "name_ar_tashkeel": "الفَتح",
+      "ayah_count": 29,
+      "start_page": 511,
+      "end_page": 515
+    },
+    {
+      "number": 49,
+      "name_ar": "الحجرات",
+      "name_ar_tashkeel": "الحُجُرَات",
+      "ayah_count": 18,
+      "start_page": 515,
+      "end_page": 517
+    },
+    {
+      "number": 50,
+      "name_ar": "ق",
+      "name_ar_tashkeel": "قٓ",
+      "ayah_count": 45,
+      "start_page": 518,
+      "end_page": 520
+    },
+    {
+      "number": 51,
+      "name_ar": "الذاريات",
+      "name_ar_tashkeel": "الذَّاريَات",
+      "ayah_count": 60,
+      "start_page": 520,
+      "end_page": 523
+    },
+    {
+      "number": 52,
+      "name_ar": "الطور",
+      "name_ar_tashkeel": "الطُّور",
+      "ayah_count": 47,
+      "start_page": 523,
+      "end_page": 525
+    },
+    {
+      "number": 53,
+      "name_ar": "النجم",
+      "name_ar_tashkeel": "النَّجم",
+      "ayah_count": 61,
+      "start_page": 526,
+      "end_page": 528
+    },
+    {
+      "number": 54,
+      "name_ar": "القمر",
+      "name_ar_tashkeel": "القَمَر",
+      "ayah_count": 55,
+      "start_page": 528,
+      "end_page": 531
+    },
+    {
+      "number": 55,
+      "name_ar": "الرحمن",
+      "name_ar_tashkeel": "الرَّحمٰن",
+      "ayah_count": 77,
+      "start_page": 531,
+      "end_page": 534
+    },
+    {
+      "number": 56,
+      "name_ar": "الواقعة",
+      "name_ar_tashkeel": "الوَاقِعة",
+      "ayah_count": 99,
+      "start_page": 534,
+      "end_page": 537
+    },
+    {
+      "number": 57,
+      "name_ar": "الحديد",
+      "name_ar_tashkeel": "الحدِيد",
+      "ayah_count": 28,
+      "start_page": 537,
+      "end_page": 541
+    },
+    {
+      "number": 58,
+      "name_ar": "المجادلة",
+      "name_ar_tashkeel": "المُجَادلة",
+      "ayah_count": 21,
+      "start_page": 542,
+      "end_page": 545
+    },
+    {
+      "number": 59,
+      "name_ar": "الحشر",
+      "name_ar_tashkeel": "الحَشر",
+      "ayah_count": 24,
+      "start_page": 545,
+      "end_page": 548
+    },
+    {
+      "number": 60,
+      "name_ar": "الممتحنة",
+      "name_ar_tashkeel": "المُمتَحنَة",
+      "ayah_count": 13,
+      "start_page": 549,
+      "end_page": 551
+    },
+    {
+      "number": 61,
+      "name_ar": "الصف",
+      "name_ar_tashkeel": "الصَّف",
+      "ayah_count": 14,
+      "start_page": 551,
+      "end_page": 552
+    },
+    {
+      "number": 62,
+      "name_ar": "الجمعة",
+      "name_ar_tashkeel": "الجُمعَة",
+      "ayah_count": 11,
+      "start_page": 553,
+      "end_page": 554
+    },
+    {
+      "number": 63,
+      "name_ar": "المنافقون",
+      "name_ar_tashkeel": "المُنَافِقُونَ",
+      "ayah_count": 11,
+      "start_page": 554,
+      "end_page": 555
+    },
+    {
+      "number": 64,
+      "name_ar": "التغابن",
+      "name_ar_tashkeel": "التغَابُن",
+      "ayah_count": 18,
+      "start_page": 556,
+      "end_page": 557
+    },
+    {
+      "number": 65,
+      "name_ar": "الطلاق",
+      "name_ar_tashkeel": "الطَّلَاق",
+      "ayah_count": 12,
+      "start_page": 558,
+      "end_page": 559
+    },
+    {
+      "number": 66,
+      "name_ar": "التحريم",
+      "name_ar_tashkeel": "التَّحرِيم",
+      "ayah_count": 12,
+      "start_page": 560,
+      "end_page": 561
+    },
+    {
+      "number": 67,
+      "name_ar": "الملك",
+      "name_ar_tashkeel": "المُلك",
+      "ayah_count": 31,
+      "start_page": 562,
+      "end_page": 564
+    },
+    {
+      "number": 68,
+      "name_ar": "القلم",
+      "name_ar_tashkeel": "القَلَم",
+      "ayah_count": 52,
+      "start_page": 564,
+      "end_page": 566
+    },
+    {
+      "number": 69,
+      "name_ar": "الحاقة",
+      "name_ar_tashkeel": "الحَاقة",
+      "ayah_count": 52,
+      "start_page": 566,
+      "end_page": 568
+    },
+    {
+      "number": 70,
+      "name_ar": "المعارج",
+      "name_ar_tashkeel": "المَعَارج",
+      "ayah_count": 44,
+      "start_page": 568,
+      "end_page": 570
+    },
+    {
+      "number": 71,
+      "name_ar": "نوح",
+      "name_ar_tashkeel": "نُوح",
+      "ayah_count": 30,
+      "start_page": 570,
+      "end_page": 571
+    },
+    {
+      "number": 72,
+      "name_ar": "الجن",
+      "name_ar_tashkeel": "الجِن",
+      "ayah_count": 28,
+      "start_page": 572,
+      "end_page": 573
+    },
+    {
+      "number": 73,
+      "name_ar": "المزمل",
+      "name_ar_tashkeel": "المُزمل",
+      "ayah_count": 18,
+      "start_page": 574,
+      "end_page": 575
+    },
+    {
+      "number": 74,
+      "name_ar": "المدثر",
+      "name_ar_tashkeel": "المُدثر",
+      "ayah_count": 55,
+      "start_page": 575,
+      "end_page": 577
+    },
+    {
+      "number": 75,
+      "name_ar": "القيامة",
+      "name_ar_tashkeel": "القِيَامة",
+      "ayah_count": 39,
+      "start_page": 577,
+      "end_page": 578
+    },
+    {
+      "number": 76,
+      "name_ar": "الإنسان",
+      "name_ar_tashkeel": "الإنسَان",
+      "ayah_count": 31,
+      "start_page": 578,
+      "end_page": 580
+    },
+    {
+      "number": 77,
+      "name_ar": "المرسلات",
+      "name_ar_tashkeel": "المُرسَلات",
+      "ayah_count": 50,
+      "start_page": 580,
+      "end_page": 581
+    },
+    {
+      "number": 78,
+      "name_ar": "النبإ",
+      "name_ar_tashkeel": "النَّبَإ",
+      "ayah_count": 40,
+      "start_page": 582,
+      "end_page": 583
+    },
+    {
+      "number": 79,
+      "name_ar": "النازعات",
+      "name_ar_tashkeel": "النَّازعَات",
+      "ayah_count": 45,
+      "start_page": 583,
+      "end_page": 584
+    },
+    {
+      "number": 80,
+      "name_ar": "عبس",
+      "name_ar_tashkeel": "عَبَسَ",
+      "ayah_count": 42,
+      "start_page": 585,
+      "end_page": 586
+    },
+    {
+      "number": 81,
+      "name_ar": "التكوير",
+      "name_ar_tashkeel": "التَّكوير",
+      "ayah_count": 29,
+      "start_page": 586,
+      "end_page": 586
+    },
+    {
+      "number": 82,
+      "name_ar": "الانفطار",
+      "name_ar_tashkeel": "الانفِطَار",
+      "ayah_count": 19,
+      "start_page": 587,
+      "end_page": 587
+    },
+    {
+      "number": 83,
+      "name_ar": "المطففين",
+      "name_ar_tashkeel": "المُطَففين",
+      "ayah_count": 36,
+      "start_page": 587,
+      "end_page": 589
+    },
+    {
+      "number": 84,
+      "name_ar": "الانشقاق",
+      "name_ar_tashkeel": "الانشِقَاق",
+      "ayah_count": 25,
+      "start_page": 589,
+      "end_page": 590
+    },
+    {
+      "number": 85,
+      "name_ar": "البروج",
+      "name_ar_tashkeel": "البُرُوج",
+      "ayah_count": 22,
+      "start_page": 590,
+      "end_page": 590
+    },
+    {
+      "number": 86,
+      "name_ar": "الطارق",
+      "name_ar_tashkeel": "الطَّارق",
+      "ayah_count": 17,
+      "start_page": 591,
+      "end_page": 591
+    },
+    {
+      "number": 87,
+      "name_ar": "الأعلى",
+      "name_ar_tashkeel": "الأعلى",
+      "ayah_count": 19,
+      "start_page": 591,
+      "end_page": 592
+    },
+    {
+      "number": 88,
+      "name_ar": "الغاشية",
+      "name_ar_tashkeel": "الغَاشِية",
+      "ayah_count": 26,
+      "start_page": 592,
+      "end_page": 593
+    },
+    {
+      "number": 89,
+      "name_ar": "الفجر",
+      "name_ar_tashkeel": "الفَجر",
+      "ayah_count": 32,
+      "start_page": 593,
+      "end_page": 594
+    },
+    {
+      "number": 90,
+      "name_ar": "البلد",
+      "name_ar_tashkeel": "البَلَد",
+      "ayah_count": 20,
+      "start_page": 594,
+      "end_page": 595
+    },
+    {
+      "number": 91,
+      "name_ar": "الشمس",
+      "name_ar_tashkeel": "الشَّمس",
+      "ayah_count": 15,
+      "start_page": 595,
+      "end_page": 595
+    },
+    {
+      "number": 92,
+      "name_ar": "الليل",
+      "name_ar_tashkeel": "اللَّيل",
+      "ayah_count": 21,
+      "start_page": 595,
+      "end_page": 596
+    },
+    {
+      "number": 93,
+      "name_ar": "الضحى",
+      "name_ar_tashkeel": "الضُّحى",
+      "ayah_count": 11,
+      "start_page": 596,
+      "end_page": 596
+    },
+    {
+      "number": 94,
+      "name_ar": "الشرح",
+      "name_ar_tashkeel": "الشَّرح",
+      "ayah_count": 8,
+      "start_page": 596,
+      "end_page": 597
+    },
+    {
+      "number": 95,
+      "name_ar": "التين",
+      "name_ar_tashkeel": "التِّين",
+      "ayah_count": 8,
+      "start_page": 597,
+      "end_page": 597
+    },
+    {
+      "number": 96,
+      "name_ar": "العلق",
+      "name_ar_tashkeel": "العَلَق",
+      "ayah_count": 20,
+      "start_page": 597,
+      "end_page": 598
+    },
+    {
+      "number": 97,
+      "name_ar": "القدر",
+      "name_ar_tashkeel": "القَدر",
+      "ayah_count": 5,
+      "start_page": 598,
+      "end_page": 598
+    },
+    {
+      "number": 98,
+      "name_ar": "البينة",
+      "name_ar_tashkeel": "البَينَة",
+      "ayah_count": 8,
+      "start_page": 598,
+      "end_page": 599
+    },
+    {
+      "number": 99,
+      "name_ar": "الزلزلة",
+      "name_ar_tashkeel": "الزَّلزَلة",
+      "ayah_count": 9,
+      "start_page": 599,
+      "end_page": 599
+    },
+    {
+      "number": 100,
+      "name_ar": "العاديات",
+      "name_ar_tashkeel": "العَاديَات",
+      "ayah_count": 11,
+      "start_page": 599,
+      "end_page": 600
+    },
+    {
+      "number": 101,
+      "name_ar": "القارعة",
+      "name_ar_tashkeel": "القَارعَة",
+      "ayah_count": 10,
+      "start_page": 600,
+      "end_page": 600
+    },
+    {
+      "number": 102,
+      "name_ar": "التكاثر",
+      "name_ar_tashkeel": "التَّكاثُر",
+      "ayah_count": 8,
+      "start_page": 600,
+      "end_page": 600
+    },
+    {
+      "number": 103,
+      "name_ar": "العصر",
+      "name_ar_tashkeel": "العَصر",
+      "ayah_count": 3,
+      "start_page": 601,
+      "end_page": 601
+    },
+    {
+      "number": 104,
+      "name_ar": "الهمزة",
+      "name_ar_tashkeel": "الهُمَزة",
+      "ayah_count": 9,
+      "start_page": 601,
+      "end_page": 601
+    },
+    {
+      "number": 105,
+      "name_ar": "الفيل",
+      "name_ar_tashkeel": "الفِيل",
+      "ayah_count": 5,
+      "start_page": 601,
+      "end_page": 601
+    },
+    {
+      "number": 106,
+      "name_ar": "قريش",
+      "name_ar_tashkeel": "قُرَيش",
+      "ayah_count": 5,
+      "start_page": 602,
+      "end_page": 602
+    },
+    {
+      "number": 107,
+      "name_ar": "الماعون",
+      "name_ar_tashkeel": "المَاعُون",
+      "ayah_count": 6,
+      "start_page": 602,
+      "end_page": 602
+    },
+    {
+      "number": 108,
+      "name_ar": "الكوثر",
+      "name_ar_tashkeel": "الكَوثر",
+      "ayah_count": 3,
+      "start_page": 602,
+      "end_page": 602
+    },
+    {
+      "number": 109,
+      "name_ar": "الكافرون",
+      "name_ar_tashkeel": "الكافِرون",
+      "ayah_count": 6,
+      "start_page": 603,
+      "end_page": 603
+    },
+    {
+      "number": 110,
+      "name_ar": "النصر",
+      "name_ar_tashkeel": "النَّصر",
+      "ayah_count": 3,
+      "start_page": 603,
+      "end_page": 603
+    },
+    {
+      "number": 111,
+      "name_ar": "المسد",
+      "name_ar_tashkeel": "المَسَد",
+      "ayah_count": 5,
+      "start_page": 603,
+      "end_page": 603
+    },
+    {
+      "number": 112,
+      "name_ar": "الإخلاص",
+      "name_ar_tashkeel": "الإخلَاص",
+      "ayah_count": 4,
+      "start_page": 604,
+      "end_page": 604
+    },
+    {
+      "number": 113,
+      "name_ar": "الفلق",
+      "name_ar_tashkeel": "الفَلَق",
+      "ayah_count": 5,
+      "start_page": 604,
+      "end_page": 604
+    },
+    {
+      "number": 114,
+      "name_ar": "الناس",
+      "name_ar_tashkeel": "النَّاس",
+      "ayah_count": 6,
+      "start_page": 604,
+      "end_page": 604
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "first_surah": 1,
+      "first_ayah": 1,
+      "last_surah": 1,
+      "last_ayah": 7,
+      "juz": 1,
+      "hizb": 1
+    },
+    {
+      "page": 2,
+      "first_surah": 2,
+      "first_ayah": 1,
+      "last_surah": 2,
+      "last_ayah": 4,
+      "juz": 1,
+      "hizb": 1
+    },
+    {
+      "page": 3,
+      "first_surah": 2,
+      "first_ayah": 5,
+      "last_surah": 2,
+      "last_ayah": 15,
+      "juz": 1,
+      "hizb": 1
+    },
+    {
+      "page": 4,
+      "first_surah": 2,
+      "first_ayah": 16,
+      "last_surah": 2,
+      "last_ayah": 23,
+      "juz": 1,
+      "hizb": 1
+    },
+    {
+      "page": 5,
+      "first_surah": 2,
+      "first_ayah": 24,
+      "last_surah": 2,
+      "last_ayah": 28,
+      "juz": 1,
+      "hizb": 1
+    },
+    {
+      "page": 6,
+      "first_surah": 2,
+      "first_ayah": 29,
+      "last_surah": 2,
+      "last_ayah": 36,
+      "juz": 1,
+      "hizb": 1
+    },
+    {
+      "page": 7,
+      "first_surah": 2,
+      "first_ayah": 37,
+      "last_surah": 2,
+      "last_ayah": 47,
+      "juz": 1,
+      "hizb": 1
+    },
+    {
+      "page": 8,
+      "first_surah": 2,
+      "first_ayah": 48,
+      "last_surah": 2,
+      "last_ayah": 56,
+      "juz": 1,
+      "hizb": 1
+    },
+    {
+      "page": 9,
+      "first_surah": 2,
+      "first_ayah": 57,
+      "last_surah": 2,
+      "last_ayah": 60,
+      "juz": 1,
+      "hizb": 1
+    },
+    {
+      "page": 10,
+      "first_surah": 2,
+      "first_ayah": 61,
+      "last_surah": 2,
+      "last_ayah": 68,
+      "juz": 1,
+      "hizb": 1
+    },
+    {
+      "page": 11,
+      "first_surah": 2,
+      "first_ayah": 69,
+      "last_surah": 2,
+      "last_ayah": 75,
+      "juz": 1,
+      "hizb": 1
+    },
+    {
+      "page": 12,
+      "first_surah": 2,
+      "first_ayah": 76,
+      "last_surah": 2,
+      "last_ayah": 82,
+      "juz": 1,
+      "hizb": 2
+    },
+    {
+      "page": 13,
+      "first_surah": 2,
+      "first_ayah": 83,
+      "last_surah": 2,
+      "last_ayah": 87,
+      "juz": 1,
+      "hizb": 2
+    },
+    {
+      "page": 14,
+      "first_surah": 2,
+      "first_ayah": 88,
+      "last_surah": 2,
+      "last_ayah": 92,
+      "juz": 1,
+      "hizb": 2
+    },
+    {
+      "page": 15,
+      "first_surah": 2,
+      "first_ayah": 93,
+      "last_surah": 2,
+      "last_ayah": 100,
+      "juz": 1,
+      "hizb": 2
+    },
+    {
+      "page": 16,
+      "first_surah": 2,
+      "first_ayah": 101,
+      "last_surah": 2,
+      "last_ayah": 104,
+      "juz": 1,
+      "hizb": 2
+    },
+    {
+      "page": 17,
+      "first_surah": 2,
+      "first_ayah": 105,
+      "last_surah": 2,
+      "last_ayah": 111,
+      "juz": 1,
+      "hizb": 2
+    },
+    {
+      "page": 18,
+      "first_surah": 2,
+      "first_ayah": 112,
+      "last_surah": 2,
+      "last_ayah": 118,
+      "juz": 1,
+      "hizb": 2
+    },
+    {
+      "page": 19,
+      "first_surah": 2,
+      "first_ayah": 119,
+      "last_surah": 2,
+      "last_ayah": 125,
+      "juz": 1,
+      "hizb": 2
+    },
+    {
+      "page": 20,
+      "first_surah": 2,
+      "first_ayah": 126,
+      "last_surah": 2,
+      "last_ayah": 133,
+      "juz": 1,
+      "hizb": 2
+    },
+    {
+      "page": 21,
+      "first_surah": 2,
+      "first_ayah": 134,
+      "last_surah": 2,
+      "last_ayah": 140,
+      "juz": 1,
+      "hizb": 2
+    },
+    {
+      "page": 22,
+      "first_surah": 2,
+      "first_ayah": 141,
+      "last_surah": 2,
+      "last_ayah": 144,
+      "juz": 2,
+      "hizb": 3
+    },
+    {
+      "page": 23,
+      "first_surah": 2,
+      "first_ayah": 145,
+      "last_surah": 2,
+      "last_ayah": 152,
+      "juz": 2,
+      "hizb": 3
+    },
+    {
+      "page": 24,
+      "first_surah": 2,
+      "first_ayah": 153,
+      "last_surah": 2,
+      "last_ayah": 162,
+      "juz": 2,
+      "hizb": 3
+    },
+    {
+      "page": 25,
+      "first_surah": 2,
+      "first_ayah": 163,
+      "last_surah": 2,
+      "last_ayah": 168,
+      "juz": 2,
+      "hizb": 3
+    },
+    {
+      "page": 26,
+      "first_surah": 2,
+      "first_ayah": 169,
+      "last_surah": 2,
+      "last_ayah": 175,
+      "juz": 2,
+      "hizb": 3
+    },
+    {
+      "page": 27,
+      "first_surah": 2,
+      "first_ayah": 176,
+      "last_surah": 2,
+      "last_ayah": 180,
+      "juz": 2,
+      "hizb": 3
+    },
+    {
+      "page": 28,
+      "first_surah": 2,
+      "first_ayah": 181,
+      "last_surah": 2,
+      "last_ayah": 185,
+      "juz": 2,
+      "hizb": 3
+    },
+    {
+      "page": 29,
+      "first_surah": 2,
+      "first_ayah": 186,
+      "last_surah": 2,
+      "last_ayah": 189,
+      "juz": 2,
+      "hizb": 3
+    },
+    {
+      "page": 30,
+      "first_surah": 2,
+      "first_ayah": 190,
+      "last_surah": 2,
+      "last_ayah": 195,
+      "juz": 2,
+      "hizb": 3
+    },
+    {
+      "page": 31,
+      "first_surah": 2,
+      "first_ayah": 196,
+      "last_surah": 2,
+      "last_ayah": 200,
+      "juz": 2,
+      "hizb": 3
+    },
+    {
+      "page": 32,
+      "first_surah": 2,
+      "first_ayah": 201,
+      "last_surah": 2,
+      "last_ayah": 208,
+      "juz": 2,
+      "hizb": 4
+    },
+    {
+      "page": 33,
+      "first_surah": 2,
+      "first_ayah": 209,
+      "last_surah": 2,
+      "last_ayah": 213,
+      "juz": 2,
+      "hizb": 4
+    },
+    {
+      "page": 34,
+      "first_surah": 2,
+      "first_ayah": 214,
+      "last_surah": 2,
+      "last_ayah": 217,
+      "juz": 2,
+      "hizb": 4
+    },
+    {
+      "page": 35,
+      "first_surah": 2,
+      "first_ayah": 218,
+      "last_surah": 2,
+      "last_ayah": 222,
+      "juz": 2,
+      "hizb": 4
+    },
+    {
+      "page": 36,
+      "first_surah": 2,
+      "first_ayah": 223,
+      "last_surah": 2,
+      "last_ayah": 228,
+      "juz": 2,
+      "hizb": 4
+    },
+    {
+      "page": 37,
+      "first_surah": 2,
+      "first_ayah": 229,
+      "last_surah": 2,
+      "last_ayah": 231,
+      "juz": 2,
+      "hizb": 4
+    },
+    {
+      "page": 38,
+      "first_surah": 2,
+      "first_ayah": 232,
+      "last_surah": 2,
+      "last_ayah": 235,
+      "juz": 2,
+      "hizb": 4
+    },
+    {
+      "page": 39,
+      "first_surah": 2,
+      "first_ayah": 236,
+      "last_surah": 2,
+      "last_ayah": 243,
+      "juz": 2,
+      "hizb": 4
+    },
+    {
+      "page": 40,
+      "first_surah": 2,
+      "first_ayah": 244,
+      "last_surah": 2,
+      "last_ayah": 246,
+      "juz": 2,
+      "hizb": 4
+    },
+    {
+      "page": 41,
+      "first_surah": 2,
+      "first_ayah": 247,
+      "last_surah": 2,
+      "last_ayah": 250,
+      "juz": 2,
+      "hizb": 4
+    },
+    {
+      "page": 42,
+      "first_surah": 2,
+      "first_ayah": 251,
+      "last_surah": 2,
+      "last_ayah": 255,
+      "juz": 3,
+      "hizb": 5
+    },
+    {
+      "page": 43,
+      "first_surah": 2,
+      "first_ayah": 256,
+      "last_surah": 2,
+      "last_ayah": 258,
+      "juz": 3,
+      "hizb": 5
+    },
+    {
+      "page": 44,
+      "first_surah": 2,
+      "first_ayah": 259,
+      "last_surah": 2,
+      "last_ayah": 263,
+      "juz": 3,
+      "hizb": 5
+    },
+    {
+      "page": 45,
+      "first_surah": 2,
+      "first_ayah": 264,
+      "last_surah": 2,
+      "last_ayah": 268,
+      "juz": 3,
+      "hizb": 5
+    },
+    {
+      "page": 46,
+      "first_surah": 2,
+      "first_ayah": 269,
+      "last_surah": 2,
+      "last_ayah": 273,
+      "juz": 3,
+      "hizb": 5
+    },
+    {
+      "page": 47,
+      "first_surah": 2,
+      "first_ayah": 274,
+      "last_surah": 2,
+      "last_ayah": 280,
+      "juz": 3,
+      "hizb": 5
+    },
+    {
+      "page": 48,
+      "first_surah": 2,
+      "first_ayah": 281,
+      "last_surah": 2,
+      "last_ayah": 281,
+      "juz": 3,
+      "hizb": 5
+    },
+    {
+      "page": 49,
+      "first_surah": 2,
+      "first_ayah": 282,
+      "last_surah": 2,
+      "last_ayah": 285,
+      "juz": 3,
+      "hizb": 5
+    },
+    {
+      "page": 50,
+      "first_surah": 3,
+      "first_ayah": 1,
+      "last_surah": 3,
+      "last_ayah": 9,
+      "juz": 3,
+      "hizb": 5
+    },
+    {
+      "page": 51,
+      "first_surah": 3,
+      "first_ayah": 10,
+      "last_surah": 3,
+      "last_ayah": 15,
+      "juz": 3,
+      "hizb": 5
+    },
+    {
+      "page": 52,
+      "first_surah": 3,
+      "first_ayah": 16,
+      "last_surah": 3,
+      "last_ayah": 22,
+      "juz": 3,
+      "hizb": 6
+    },
+    {
+      "page": 53,
+      "first_surah": 3,
+      "first_ayah": 23,
+      "last_surah": 3,
+      "last_ayah": 29,
+      "juz": 3,
+      "hizb": 6
+    },
+    {
+      "page": 54,
+      "first_surah": 3,
+      "first_ayah": 30,
+      "last_surah": 3,
+      "last_ayah": 37,
+      "juz": 3,
+      "hizb": 6
+    },
+    {
+      "page": 55,
+      "first_surah": 3,
+      "first_ayah": 38,
+      "last_surah": 3,
+      "last_ayah": 45,
+      "juz": 3,
+      "hizb": 6
+    },
+    {
+      "page": 56,
+      "first_surah": 3,
+      "first_ayah": 46,
+      "last_surah": 3,
+      "last_ayah": 51,
+      "juz": 3,
+      "hizb": 6
+    },
+    {
+      "page": 57,
+      "first_surah": 3,
+      "first_ayah": 52,
+      "last_surah": 3,
+      "last_ayah": 60,
+      "juz": 3,
+      "hizb": 6
+    },
+    {
+      "page": 58,
+      "first_surah": 3,
+      "first_ayah": 61,
+      "last_surah": 3,
+      "last_ayah": 69,
+      "juz": 3,
+      "hizb": 6
+    },
+    {
+      "page": 59,
+      "first_surah": 3,
+      "first_ayah": 70,
+      "last_surah": 3,
+      "last_ayah": 76,
+      "juz": 3,
+      "hizb": 6
+    },
+    {
+      "page": 60,
+      "first_surah": 3,
+      "first_ayah": 77,
+      "last_surah": 3,
+      "last_ayah": 82,
+      "juz": 3,
+      "hizb": 6
+    },
+    {
+      "page": 61,
+      "first_surah": 3,
+      "first_ayah": 83,
+      "last_surah": 3,
+      "last_ayah": 90,
+      "juz": 3,
+      "hizb": 6
+    },
+    {
+      "page": 62,
+      "first_surah": 3,
+      "first_ayah": 91,
+      "last_surah": 3,
+      "last_ayah": 100,
+      "juz": 4,
+      "hizb": 7
+    },
+    {
+      "page": 63,
+      "first_surah": 3,
+      "first_ayah": 101,
+      "last_surah": 3,
+      "last_ayah": 108,
+      "juz": 4,
+      "hizb": 7
+    },
+    {
+      "page": 64,
+      "first_surah": 3,
+      "first_ayah": 109,
+      "last_surah": 3,
+      "last_ayah": 115,
+      "juz": 4,
+      "hizb": 7
+    },
+    {
+      "page": 65,
+      "first_surah": 3,
+      "first_ayah": 116,
+      "last_surah": 3,
+      "last_ayah": 121,
+      "juz": 4,
+      "hizb": 7
+    },
+    {
+      "page": 66,
+      "first_surah": 3,
+      "first_ayah": 122,
+      "last_surah": 3,
+      "last_ayah": 132,
+      "juz": 4,
+      "hizb": 7
+    },
+    {
+      "page": 67,
+      "first_surah": 3,
+      "first_ayah": 133,
+      "last_surah": 3,
+      "last_ayah": 140,
+      "juz": 4,
+      "hizb": 7
+    },
+    {
+      "page": 68,
+      "first_surah": 3,
+      "first_ayah": 141,
+      "last_surah": 3,
+      "last_ayah": 148,
+      "juz": 4,
+      "hizb": 7
+    },
+    {
+      "page": 69,
+      "first_surah": 3,
+      "first_ayah": 149,
+      "last_surah": 3,
+      "last_ayah": 153,
+      "juz": 4,
+      "hizb": 7
+    },
+    {
+      "page": 70,
+      "first_surah": 3,
+      "first_ayah": 154,
+      "last_surah": 3,
+      "last_ayah": 157,
+      "juz": 4,
+      "hizb": 7
+    },
+    {
+      "page": 71,
+      "first_surah": 3,
+      "first_ayah": 158,
+      "last_surah": 3,
+      "last_ayah": 165,
+      "juz": 4,
+      "hizb": 7
+    },
+    {
+      "page": 72,
+      "first_surah": 3,
+      "first_ayah": 166,
+      "last_surah": 3,
+      "last_ayah": 173,
+      "juz": 4,
+      "hizb": 7
+    },
+    {
+      "page": 73,
+      "first_surah": 3,
+      "first_ayah": 174,
+      "last_surah": 3,
+      "last_ayah": 180,
+      "juz": 4,
+      "hizb": 8
+    },
+    {
+      "page": 74,
+      "first_surah": 3,
+      "first_ayah": 181,
+      "last_surah": 3,
+      "last_ayah": 186,
+      "juz": 4,
+      "hizb": 8
+    },
+    {
+      "page": 75,
+      "first_surah": 3,
+      "first_ayah": 187,
+      "last_surah": 3,
+      "last_ayah": 194,
+      "juz": 4,
+      "hizb": 8
+    },
+    {
+      "page": 76,
+      "first_surah": 3,
+      "first_ayah": 195,
+      "last_surah": 3,
+      "last_ayah": 200,
+      "juz": 4,
+      "hizb": 8
+    },
+    {
+      "page": 77,
+      "first_surah": 4,
+      "first_ayah": 1,
+      "last_surah": 4,
+      "last_ayah": 6,
+      "juz": 4,
+      "hizb": 8
+    },
+    {
+      "page": 78,
+      "first_surah": 4,
+      "first_ayah": 7,
+      "last_surah": 4,
+      "last_ayah": 11,
+      "juz": 4,
+      "hizb": 8
+    },
+    {
+      "page": 79,
+      "first_surah": 4,
+      "first_ayah": 12,
+      "last_surah": 4,
+      "last_ayah": 14,
+      "juz": 4,
+      "hizb": 8
+    },
+    {
+      "page": 80,
+      "first_surah": 4,
+      "first_ayah": 15,
+      "last_surah": 4,
+      "last_ayah": 19,
+      "juz": 4,
+      "hizb": 8
+    },
+    {
+      "page": 81,
+      "first_surah": 4,
+      "first_ayah": 20,
+      "last_surah": 4,
+      "last_ayah": 23,
+      "juz": 4,
+      "hizb": 8
+    },
+    {
+      "page": 82,
+      "first_surah": 4,
+      "first_ayah": 24,
+      "last_surah": 4,
+      "last_ayah": 26,
+      "juz": 5,
+      "hizb": 9
+    },
+    {
+      "page": 83,
+      "first_surah": 4,
+      "first_ayah": 27,
+      "last_surah": 4,
+      "last_ayah": 33,
+      "juz": 5,
+      "hizb": 9
+    },
+    {
+      "page": 84,
+      "first_surah": 4,
+      "first_ayah": 34,
+      "last_surah": 4,
+      "last_ayah": 37,
+      "juz": 5,
+      "hizb": 9
+    },
+    {
+      "page": 85,
+      "first_surah": 4,
+      "first_ayah": 38,
+      "last_surah": 4,
+      "last_ayah": 44,
+      "juz": 5,
+      "hizb": 9
+    },
+    {
+      "page": 86,
+      "first_surah": 4,
+      "first_ayah": 45,
+      "last_surah": 4,
+      "last_ayah": 50,
+      "juz": 5,
+      "hizb": 9
+    },
+    {
+      "page": 87,
+      "first_surah": 4,
+      "first_ayah": 51,
+      "last_surah": 4,
+      "last_ayah": 58,
+      "juz": 5,
+      "hizb": 9
+    },
+    {
+      "page": 88,
+      "first_surah": 4,
+      "first_ayah": 59,
+      "last_surah": 4,
+      "last_ayah": 64,
+      "juz": 5,
+      "hizb": 9
+    },
+    {
+      "page": 89,
+      "first_surah": 4,
+      "first_ayah": 65,
+      "last_surah": 4,
+      "last_ayah": 73,
+      "juz": 5,
+      "hizb": 9
+    },
+    {
+      "page": 90,
+      "first_surah": 4,
+      "first_ayah": 74,
+      "last_surah": 4,
+      "last_ayah": 78,
+      "juz": 5,
+      "hizb": 9
+    },
+    {
+      "page": 91,
+      "first_surah": 4,
+      "first_ayah": 79,
+      "last_surah": 4,
+      "last_ayah": 85,
+      "juz": 5,
+      "hizb": 9
+    },
+    {
+      "page": 92,
+      "first_surah": 4,
+      "first_ayah": 86,
+      "last_surah": 4,
+      "last_ayah": 90,
+      "juz": 5,
+      "hizb": 10
+    },
+    {
+      "page": 93,
+      "first_surah": 4,
+      "first_ayah": 91,
+      "last_surah": 4,
+      "last_ayah": 93,
+      "juz": 5,
+      "hizb": 10
+    },
+    {
+      "page": 94,
+      "first_surah": 4,
+      "first_ayah": 94,
+      "last_surah": 4,
+      "last_ayah": 100,
+      "juz": 5,
+      "hizb": 10
+    },
+    {
+      "page": 95,
+      "first_surah": 4,
+      "first_ayah": 101,
+      "last_surah": 4,
+      "last_ayah": 104,
+      "juz": 5,
+      "hizb": 10
+    },
+    {
+      "page": 96,
+      "first_surah": 4,
+      "first_ayah": 105,
+      "last_surah": 4,
+      "last_ayah": 112,
+      "juz": 5,
+      "hizb": 10
+    },
+    {
+      "page": 97,
+      "first_surah": 4,
+      "first_ayah": 113,
+      "last_surah": 4,
+      "last_ayah": 120,
+      "juz": 5,
+      "hizb": 10
+    },
+    {
+      "page": 98,
+      "first_surah": 4,
+      "first_ayah": 121,
+      "last_surah": 4,
+      "last_ayah": 126,
+      "juz": 5,
+      "hizb": 10
+    },
+    {
+      "page": 99,
+      "first_surah": 4,
+      "first_ayah": 127,
+      "last_surah": 4,
+      "last_ayah": 133,
+      "juz": 5,
+      "hizb": 10
+    },
+    {
+      "page": 100,
+      "first_surah": 4,
+      "first_ayah": 134,
+      "last_surah": 4,
+      "last_ayah": 139,
+      "juz": 5,
+      "hizb": 10
+    },
+    {
+      "page": 101,
+      "first_surah": 4,
+      "first_ayah": 140,
+      "last_surah": 4,
+      "last_ayah": 146,
+      "juz": 5,
+      "hizb": 10
+    },
+    {
+      "page": 102,
+      "first_surah": 4,
+      "first_ayah": 147,
+      "last_surah": 4,
+      "last_ayah": 153,
+      "juz": 6,
+      "hizb": 11
+    },
+    {
+      "page": 103,
+      "first_surah": 4,
+      "first_ayah": 154,
+      "last_surah": 4,
+      "last_ayah": 161,
+      "juz": 6,
+      "hizb": 11
+    },
+    {
+      "page": 104,
+      "first_surah": 4,
+      "first_ayah": 162,
+      "last_surah": 4,
+      "last_ayah": 169,
+      "juz": 6,
+      "hizb": 11
+    },
+    {
+      "page": 105,
+      "first_surah": 4,
+      "first_ayah": 170,
+      "last_surah": 4,
+      "last_ayah": 174,
+      "juz": 6,
+      "hizb": 11
+    },
+    {
+      "page": 106,
+      "first_surah": 4,
+      "first_ayah": 175,
+      "last_surah": 5,
+      "last_ayah": 3,
+      "juz": 6,
+      "hizb": 11
+    },
+    {
+      "page": 107,
+      "first_surah": 5,
+      "first_ayah": 4,
+      "last_surah": 5,
+      "last_ayah": 6,
+      "juz": 6,
+      "hizb": 11
+    },
+    {
+      "page": 108,
+      "first_surah": 5,
+      "first_ayah": 7,
+      "last_surah": 5,
+      "last_ayah": 10,
+      "juz": 6,
+      "hizb": 11
+    },
+    {
+      "page": 109,
+      "first_surah": 5,
+      "first_ayah": 11,
+      "last_surah": 5,
+      "last_ayah": 14,
+      "juz": 6,
+      "hizb": 11
+    },
+    {
+      "page": 110,
+      "first_surah": 5,
+      "first_ayah": 15,
+      "last_surah": 5,
+      "last_ayah": 19,
+      "juz": 6,
+      "hizb": 11
+    },
+    {
+      "page": 111,
+      "first_surah": 5,
+      "first_ayah": 20,
+      "last_surah": 5,
+      "last_ayah": 25,
+      "juz": 6,
+      "hizb": 11
+    },
+    {
+      "page": 112,
+      "first_surah": 5,
+      "first_ayah": 26,
+      "last_surah": 5,
+      "last_ayah": 33,
+      "juz": 6,
+      "hizb": 12
+    },
+    {
+      "page": 113,
+      "first_surah": 5,
+      "first_ayah": 34,
+      "last_surah": 5,
+      "last_ayah": 38,
+      "juz": 6,
+      "hizb": 12
+    },
+    {
+      "page": 114,
+      "first_surah": 5,
+      "first_ayah": 39,
+      "last_surah": 5,
+      "last_ayah": 43,
+      "juz": 6,
+      "hizb": 12
+    },
+    {
+      "page": 115,
+      "first_surah": 5,
+      "first_ayah": 44,
+      "last_surah": 5,
+      "last_ayah": 47,
+      "juz": 6,
+      "hizb": 12
+    },
+    {
+      "page": 116,
+      "first_surah": 5,
+      "first_ayah": 48,
+      "last_surah": 5,
+      "last_ayah": 52,
+      "juz": 6,
+      "hizb": 12
+    },
+    {
+      "page": 117,
+      "first_surah": 5,
+      "first_ayah": 53,
+      "last_surah": 5,
+      "last_ayah": 59,
+      "juz": 6,
+      "hizb": 12
+    },
+    {
+      "page": 118,
+      "first_surah": 5,
+      "first_ayah": 60,
+      "last_surah": 5,
+      "last_ayah": 66,
+      "juz": 6,
+      "hizb": 12
+    },
+    {
+      "page": 119,
+      "first_surah": 5,
+      "first_ayah": 67,
+      "last_surah": 5,
+      "last_ayah": 72,
+      "juz": 6,
+      "hizb": 12
+    },
+    {
+      "page": 120,
+      "first_surah": 5,
+      "first_ayah": 73,
+      "last_surah": 5,
+      "last_ayah": 79,
+      "juz": 6,
+      "hizb": 12
+    },
+    {
+      "page": 121,
+      "first_surah": 5,
+      "first_ayah": 80,
+      "last_surah": 5,
+      "last_ayah": 85,
+      "juz": 6,
+      "hizb": 12
+    },
+    {
+      "page": 122,
+      "first_surah": 5,
+      "first_ayah": 86,
+      "last_surah": 5,
+      "last_ayah": 92,
+      "juz": 7,
+      "hizb": 13
+    },
+    {
+      "page": 123,
+      "first_surah": 5,
+      "first_ayah": 93,
+      "last_surah": 5,
+      "last_ayah": 97,
+      "juz": 7,
+      "hizb": 13
+    },
+    {
+      "page": 124,
+      "first_surah": 5,
+      "first_ayah": 98,
+      "last_surah": 5,
+      "last_ayah": 105,
+      "juz": 7,
+      "hizb": 13
+    },
+    {
+      "page": 125,
+      "first_surah": 5,
+      "first_ayah": 106,
+      "last_surah": 5,
+      "last_ayah": 110,
+      "juz": 7,
+      "hizb": 13
+    },
+    {
+      "page": 126,
+      "first_surah": 5,
+      "first_ayah": 111,
+      "last_surah": 5,
+      "last_ayah": 115,
+      "juz": 7,
+      "hizb": 13
+    },
+    {
+      "page": 127,
+      "first_surah": 5,
+      "first_ayah": 116,
+      "last_surah": 5,
+      "last_ayah": 122,
+      "juz": 7,
+      "hizb": 13
+    },
+    {
+      "page": 128,
+      "first_surah": 6,
+      "first_ayah": 1,
+      "last_surah": 6,
+      "last_ayah": 9,
+      "juz": 7,
+      "hizb": 13
+    },
+    {
+      "page": 129,
+      "first_surah": 6,
+      "first_ayah": 10,
+      "last_surah": 6,
+      "last_ayah": 19,
+      "juz": 7,
+      "hizb": 13
+    },
+    {
+      "page": 130,
+      "first_surah": 6,
+      "first_ayah": 20,
+      "last_surah": 6,
+      "last_ayah": 28,
+      "juz": 7,
+      "hizb": 13
+    },
+    {
+      "page": 131,
+      "first_surah": 6,
+      "first_ayah": 29,
+      "last_surah": 6,
+      "last_ayah": 36,
+      "juz": 7,
+      "hizb": 13
+    },
+    {
+      "page": 132,
+      "first_surah": 6,
+      "first_ayah": 37,
+      "last_surah": 6,
+      "last_ayah": 45,
+      "juz": 7,
+      "hizb": 14
+    },
+    {
+      "page": 133,
+      "first_surah": 6,
+      "first_ayah": 46,
+      "last_surah": 6,
+      "last_ayah": 53,
+      "juz": 7,
+      "hizb": 14
+    },
+    {
+      "page": 134,
+      "first_surah": 6,
+      "first_ayah": 54,
+      "last_surah": 6,
+      "last_ayah": 60,
+      "juz": 7,
+      "hizb": 14
+    },
+    {
+      "page": 135,
+      "first_surah": 6,
+      "first_ayah": 61,
+      "last_surah": 6,
+      "last_ayah": 68,
+      "juz": 7,
+      "hizb": 14
+    },
+    {
+      "page": 136,
+      "first_surah": 6,
+      "first_ayah": 69,
+      "last_surah": 6,
+      "last_ayah": 74,
+      "juz": 7,
+      "hizb": 14
+    },
+    {
+      "page": 137,
+      "first_surah": 6,
+      "first_ayah": 75,
+      "last_surah": 6,
+      "last_ayah": 82,
+      "juz": 7,
+      "hizb": 14
+    },
+    {
+      "page": 138,
+      "first_surah": 6,
+      "first_ayah": 83,
+      "last_surah": 6,
+      "last_ayah": 91,
+      "juz": 7,
+      "hizb": 14
+    },
+    {
+      "page": 139,
+      "first_surah": 6,
+      "first_ayah": 92,
+      "last_surah": 6,
+      "last_ayah": 95,
+      "juz": 7,
+      "hizb": 14
+    },
+    {
+      "page": 140,
+      "first_surah": 6,
+      "first_ayah": 96,
+      "last_surah": 6,
+      "last_ayah": 102,
+      "juz": 7,
+      "hizb": 14
+    },
+    {
+      "page": 141,
+      "first_surah": 6,
+      "first_ayah": 103,
+      "last_surah": 6,
+      "last_ayah": 111,
+      "juz": 7,
+      "hizb": 14
+    },
+    {
+      "page": 142,
+      "first_surah": 6,
+      "first_ayah": 112,
+      "last_surah": 6,
+      "last_ayah": 119,
+      "juz": 8,
+      "hizb": 15
+    },
+    {
+      "page": 143,
+      "first_surah": 6,
+      "first_ayah": 120,
+      "last_surah": 6,
+      "last_ayah": 125,
+      "juz": 8,
+      "hizb": 15
+    },
+    {
+      "page": 144,
+      "first_surah": 6,
+      "first_ayah": 126,
+      "last_surah": 6,
+      "last_ayah": 131,
+      "juz": 8,
+      "hizb": 15
+    },
+    {
+      "page": 145,
+      "first_surah": 6,
+      "first_ayah": 132,
+      "last_surah": 6,
+      "last_ayah": 138,
+      "juz": 8,
+      "hizb": 15
+    },
+    {
+      "page": 146,
+      "first_surah": 6,
+      "first_ayah": 139,
+      "last_surah": 6,
+      "last_ayah": 143,
+      "juz": 8,
+      "hizb": 15
+    },
+    {
+      "page": 147,
+      "first_surah": 6,
+      "first_ayah": 144,
+      "last_surah": 6,
+      "last_ayah": 147,
+      "juz": 8,
+      "hizb": 15
+    },
+    {
+      "page": 148,
+      "first_surah": 6,
+      "first_ayah": 148,
+      "last_surah": 6,
+      "last_ayah": 152,
+      "juz": 8,
+      "hizb": 15
+    },
+    {
+      "page": 149,
+      "first_surah": 6,
+      "first_ayah": 153,
+      "last_surah": 6,
+      "last_ayah": 158,
+      "juz": 8,
+      "hizb": 15
+    },
+    {
+      "page": 150,
+      "first_surah": 6,
+      "first_ayah": 159,
+      "last_surah": 6,
+      "last_ayah": 167,
+      "juz": 8,
+      "hizb": 15
+    },
+    {
+      "page": 151,
+      "first_surah": 7,
+      "first_ayah": 1,
+      "last_surah": 7,
+      "last_ayah": 10,
+      "juz": 8,
+      "hizb": 15
+    },
+    {
+      "page": 152,
+      "first_surah": 7,
+      "first_ayah": 11,
+      "last_surah": 7,
+      "last_ayah": 21,
+      "juz": 8,
+      "hizb": 16
+    },
+    {
+      "page": 153,
+      "first_surah": 7,
+      "first_ayah": 22,
+      "last_surah": 7,
+      "last_ayah": 28,
+      "juz": 8,
+      "hizb": 16
+    },
+    {
+      "page": 154,
+      "first_surah": 7,
+      "first_ayah": 29,
+      "last_surah": 7,
+      "last_ayah": 35,
+      "juz": 8,
+      "hizb": 16
+    },
+    {
+      "page": 155,
+      "first_surah": 7,
+      "first_ayah": 36,
+      "last_surah": 7,
+      "last_ayah": 42,
+      "juz": 8,
+      "hizb": 16
+    },
+    {
+      "page": 156,
+      "first_surah": 7,
+      "first_ayah": 43,
+      "last_surah": 7,
+      "last_ayah": 50,
+      "juz": 8,
+      "hizb": 16
+    },
+    {
+      "page": 157,
+      "first_surah": 7,
+      "first_ayah": 51,
+      "last_surah": 7,
+      "last_ayah": 56,
+      "juz": 8,
+      "hizb": 16
+    },
+    {
+      "page": 158,
+      "first_surah": 7,
+      "first_ayah": 57,
+      "last_surah": 7,
+      "last_ayah": 66,
+      "juz": 8,
+      "hizb": 16
+    },
+    {
+      "page": 159,
+      "first_surah": 7,
+      "first_ayah": 67,
+      "last_surah": 7,
+      "last_ayah": 72,
+      "juz": 8,
+      "hizb": 16
+    },
+    {
+      "page": 160,
+      "first_surah": 7,
+      "first_ayah": 73,
+      "last_surah": 7,
+      "last_ayah": 80,
+      "juz": 8,
+      "hizb": 16
+    },
+    {
+      "page": 161,
+      "first_surah": 7,
+      "first_ayah": 81,
+      "last_surah": 7,
+      "last_ayah": 86,
+      "juz": 8,
+      "hizb": 16
+    },
+    {
+      "page": 162,
+      "first_surah": 7,
+      "first_ayah": 87,
+      "last_surah": 7,
+      "last_ayah": 94,
+      "juz": 9,
+      "hizb": 17
+    },
+    {
+      "page": 163,
+      "first_surah": 7,
+      "first_ayah": 95,
+      "last_surah": 7,
+      "last_ayah": 103,
+      "juz": 9,
+      "hizb": 17
+    },
+    {
+      "page": 164,
+      "first_surah": 7,
+      "first_ayah": 104,
+      "last_surah": 7,
+      "last_ayah": 119,
+      "juz": 9,
+      "hizb": 17
+    },
+    {
+      "page": 165,
+      "first_surah": 7,
+      "first_ayah": 120,
+      "last_surah": 7,
+      "last_ayah": 129,
+      "juz": 9,
+      "hizb": 17
+    },
+    {
+      "page": 166,
+      "first_surah": 7,
+      "first_ayah": 130,
+      "last_surah": 7,
+      "last_ayah": 137,
+      "juz": 9,
+      "hizb": 17
+    },
+    {
+      "page": 167,
+      "first_surah": 7,
+      "first_ayah": 138,
+      "last_surah": 7,
+      "last_ayah": 143,
+      "juz": 9,
+      "hizb": 17
+    },
+    {
+      "page": 168,
+      "first_surah": 7,
+      "first_ayah": 144,
+      "last_surah": 7,
+      "last_ayah": 149,
+      "juz": 9,
+      "hizb": 17
+    },
+    {
+      "page": 169,
+      "first_surah": 7,
+      "first_ayah": 150,
+      "last_surah": 7,
+      "last_ayah": 155,
+      "juz": 9,
+      "hizb": 17
+    },
+    {
+      "page": 170,
+      "first_surah": 7,
+      "first_ayah": 156,
+      "last_surah": 7,
+      "last_ayah": 159,
+      "juz": 9,
+      "hizb": 17
+    },
+    {
+      "page": 171,
+      "first_surah": 7,
+      "first_ayah": 160,
+      "last_surah": 7,
+      "last_ayah": 163,
+      "juz": 9,
+      "hizb": 17
+    },
+    {
+      "page": 172,
+      "first_surah": 7,
+      "first_ayah": 164,
+      "last_surah": 7,
+      "last_ayah": 170,
+      "juz": 9,
+      "hizb": 17
+    },
+    {
+      "page": 173,
+      "first_surah": 7,
+      "first_ayah": 171,
+      "last_surah": 7,
+      "last_ayah": 178,
+      "juz": 9,
+      "hizb": 18
+    },
+    {
+      "page": 174,
+      "first_surah": 7,
+      "first_ayah": 179,
+      "last_surah": 7,
+      "last_ayah": 187,
+      "juz": 9,
+      "hizb": 18
+    },
+    {
+      "page": 175,
+      "first_surah": 7,
+      "first_ayah": 188,
+      "last_surah": 7,
+      "last_ayah": 195,
+      "juz": 9,
+      "hizb": 18
+    },
+    {
+      "page": 176,
+      "first_surah": 7,
+      "first_ayah": 196,
+      "last_surah": 7,
+      "last_ayah": 206,
+      "juz": 9,
+      "hizb": 18
+    },
+    {
+      "page": 177,
+      "first_surah": 8,
+      "first_ayah": 1,
+      "last_surah": 8,
+      "last_ayah": 8,
+      "juz": 9,
+      "hizb": 18
+    },
+    {
+      "page": 178,
+      "first_surah": 8,
+      "first_ayah": 9,
+      "last_surah": 8,
+      "last_ayah": 16,
+      "juz": 9,
+      "hizb": 18
+    },
+    {
+      "page": 179,
+      "first_surah": 8,
+      "first_ayah": 17,
+      "last_surah": 8,
+      "last_ayah": 25,
+      "juz": 9,
+      "hizb": 18
+    },
+    {
+      "page": 180,
+      "first_surah": 8,
+      "first_ayah": 26,
+      "last_surah": 8,
+      "last_ayah": 33,
+      "juz": 9,
+      "hizb": 18
+    },
+    {
+      "page": 181,
+      "first_surah": 8,
+      "first_ayah": 34,
+      "last_surah": 8,
+      "last_ayah": 40,
+      "juz": 9,
+      "hizb": 18
+    },
+    {
+      "page": 182,
+      "first_surah": 8,
+      "first_ayah": 41,
+      "last_surah": 8,
+      "last_ayah": 46,
+      "juz": 10,
+      "hizb": 19
+    },
+    {
+      "page": 183,
+      "first_surah": 8,
+      "first_ayah": 47,
+      "last_surah": 8,
+      "last_ayah": 53,
+      "juz": 10,
+      "hizb": 19
+    },
+    {
+      "page": 184,
+      "first_surah": 8,
+      "first_ayah": 54,
+      "last_surah": 8,
+      "last_ayah": 62,
+      "juz": 10,
+      "hizb": 19
+    },
+    {
+      "page": 185,
+      "first_surah": 8,
+      "first_ayah": 63,
+      "last_surah": 8,
+      "last_ayah": 70,
+      "juz": 10,
+      "hizb": 19
+    },
+    {
+      "page": 186,
+      "first_surah": 8,
+      "first_ayah": 71,
+      "last_surah": 8,
+      "last_ayah": 76,
+      "juz": 10,
+      "hizb": 19
+    },
+    {
+      "page": 187,
+      "first_surah": 9,
+      "first_ayah": 1,
+      "last_surah": 9,
+      "last_ayah": 6,
+      "juz": 10,
+      "hizb": 19
+    },
+    {
+      "page": 188,
+      "first_surah": 9,
+      "first_ayah": 7,
+      "last_surah": 9,
+      "last_ayah": 13,
+      "juz": 10,
+      "hizb": 19
+    },
+    {
+      "page": 189,
+      "first_surah": 9,
+      "first_ayah": 14,
+      "last_surah": 9,
+      "last_ayah": 20,
+      "juz": 10,
+      "hizb": 19
+    },
+    {
+      "page": 190,
+      "first_surah": 9,
+      "first_ayah": 21,
+      "last_surah": 9,
+      "last_ayah": 26,
+      "juz": 10,
+      "hizb": 19
+    },
+    {
+      "page": 191,
+      "first_surah": 9,
+      "first_ayah": 27,
+      "last_surah": 9,
+      "last_ayah": 31,
+      "juz": 10,
+      "hizb": 19
+    },
+    {
+      "page": 192,
+      "first_surah": 9,
+      "first_ayah": 32,
+      "last_surah": 9,
+      "last_ayah": 36,
+      "juz": 10,
+      "hizb": 19
+    },
+    {
+      "page": 193,
+      "first_surah": 9,
+      "first_ayah": 37,
+      "last_surah": 9,
+      "last_ayah": 40,
+      "juz": 10,
+      "hizb": 20
+    },
+    {
+      "page": 194,
+      "first_surah": 9,
+      "first_ayah": 41,
+      "last_surah": 9,
+      "last_ayah": 47,
+      "juz": 10,
+      "hizb": 20
+    },
+    {
+      "page": 195,
+      "first_surah": 9,
+      "first_ayah": 48,
+      "last_surah": 9,
+      "last_ayah": 54,
+      "juz": 10,
+      "hizb": 20
+    },
+    {
+      "page": 196,
+      "first_surah": 9,
+      "first_ayah": 55,
+      "last_surah": 9,
+      "last_ayah": 61,
+      "juz": 10,
+      "hizb": 20
+    },
+    {
+      "page": 197,
+      "first_surah": 9,
+      "first_ayah": 62,
+      "last_surah": 9,
+      "last_ayah": 68,
+      "juz": 10,
+      "hizb": 20
+    },
+    {
+      "page": 198,
+      "first_surah": 9,
+      "first_ayah": 69,
+      "last_surah": 9,
+      "last_ayah": 73,
+      "juz": 10,
+      "hizb": 20
+    },
+    {
+      "page": 199,
+      "first_surah": 9,
+      "first_ayah": 74,
+      "last_surah": 9,
+      "last_ayah": 80,
+      "juz": 10,
+      "hizb": 20
+    },
+    {
+      "page": 200,
+      "first_surah": 9,
+      "first_ayah": 81,
+      "last_surah": 9,
+      "last_ayah": 87,
+      "juz": 10,
+      "hizb": 20
+    },
+    {
+      "page": 201,
+      "first_surah": 9,
+      "first_ayah": 88,
+      "last_surah": 9,
+      "last_ayah": 94,
+      "juz": 10,
+      "hizb": 20
+    },
+    {
+      "page": 202,
+      "first_surah": 9,
+      "first_ayah": 95,
+      "last_surah": 9,
+      "last_ayah": 100,
+      "juz": 11,
+      "hizb": 21
+    },
+    {
+      "page": 203,
+      "first_surah": 9,
+      "first_ayah": 101,
+      "last_surah": 9,
+      "last_ayah": 107,
+      "juz": 11,
+      "hizb": 21
+    },
+    {
+      "page": 204,
+      "first_surah": 9,
+      "first_ayah": 108,
+      "last_surah": 9,
+      "last_ayah": 112,
+      "juz": 11,
+      "hizb": 21
+    },
+    {
+      "page": 205,
+      "first_surah": 9,
+      "first_ayah": 113,
+      "last_surah": 9,
+      "last_ayah": 118,
+      "juz": 11,
+      "hizb": 21
+    },
+    {
+      "page": 206,
+      "first_surah": 9,
+      "first_ayah": 119,
+      "last_surah": 9,
+      "last_ayah": 123,
+      "juz": 11,
+      "hizb": 21
+    },
+    {
+      "page": 207,
+      "first_surah": 9,
+      "first_ayah": 124,
+      "last_surah": 9,
+      "last_ayah": 130,
+      "juz": 11,
+      "hizb": 21
+    },
+    {
+      "page": 208,
+      "first_surah": 10,
+      "first_ayah": 1,
+      "last_surah": 10,
+      "last_ayah": 6,
+      "juz": 11,
+      "hizb": 21
+    },
+    {
+      "page": 209,
+      "first_surah": 10,
+      "first_ayah": 7,
+      "last_surah": 10,
+      "last_ayah": 14,
+      "juz": 11,
+      "hizb": 21
+    },
+    {
+      "page": 210,
+      "first_surah": 10,
+      "first_ayah": 15,
+      "last_surah": 10,
+      "last_ayah": 20,
+      "juz": 11,
+      "hizb": 21
+    },
+    {
+      "page": 211,
+      "first_surah": 10,
+      "first_ayah": 21,
+      "last_surah": 10,
+      "last_ayah": 25,
+      "juz": 11,
+      "hizb": 21
+    },
+    {
+      "page": 212,
+      "first_surah": 10,
+      "first_ayah": 26,
+      "last_surah": 10,
+      "last_ayah": 33,
+      "juz": 11,
+      "hizb": 22
+    },
+    {
+      "page": 213,
+      "first_surah": 10,
+      "first_ayah": 34,
+      "last_surah": 10,
+      "last_ayah": 42,
+      "juz": 11,
+      "hizb": 22
+    },
+    {
+      "page": 214,
+      "first_surah": 10,
+      "first_ayah": 43,
+      "last_surah": 10,
+      "last_ayah": 53,
+      "juz": 11,
+      "hizb": 22
+    },
+    {
+      "page": 215,
+      "first_surah": 10,
+      "first_ayah": 54,
+      "last_surah": 10,
+      "last_ayah": 61,
+      "juz": 11,
+      "hizb": 22
+    },
+    {
+      "page": 216,
+      "first_surah": 10,
+      "first_ayah": 62,
+      "last_surah": 10,
+      "last_ayah": 70,
+      "juz": 11,
+      "hizb": 22
+    },
+    {
+      "page": 217,
+      "first_surah": 10,
+      "first_ayah": 71,
+      "last_surah": 10,
+      "last_ayah": 78,
+      "juz": 11,
+      "hizb": 22
+    },
+    {
+      "page": 218,
+      "first_surah": 10,
+      "first_ayah": 79,
+      "last_surah": 10,
+      "last_ayah": 88,
+      "juz": 11,
+      "hizb": 22
+    },
+    {
+      "page": 219,
+      "first_surah": 10,
+      "first_ayah": 89,
+      "last_surah": 10,
+      "last_ayah": 97,
+      "juz": 11,
+      "hizb": 22
+    },
+    {
+      "page": 220,
+      "first_surah": 10,
+      "first_ayah": 98,
+      "last_surah": 10,
+      "last_ayah": 106,
+      "juz": 11,
+      "hizb": 22
+    },
+    {
+      "page": 221,
+      "first_surah": 10,
+      "first_ayah": 107,
+      "last_surah": 11,
+      "last_ayah": 5,
+      "juz": 11,
+      "hizb": 22
+    },
+    {
+      "page": 222,
+      "first_surah": 11,
+      "first_ayah": 6,
+      "last_surah": 11,
+      "last_ayah": 12,
+      "juz": 12,
+      "hizb": 23
+    },
+    {
+      "page": 223,
+      "first_surah": 11,
+      "first_ayah": 13,
+      "last_surah": 11,
+      "last_ayah": 19,
+      "juz": 12,
+      "hizb": 23
+    },
+    {
+      "page": 224,
+      "first_surah": 11,
+      "first_ayah": 20,
+      "last_surah": 11,
+      "last_ayah": 28,
+      "juz": 12,
+      "hizb": 23
+    },
+    {
+      "page": 225,
+      "first_surah": 11,
+      "first_ayah": 29,
+      "last_surah": 11,
+      "last_ayah": 37,
+      "juz": 12,
+      "hizb": 23
+    },
+    {
+      "page": 226,
+      "first_surah": 11,
+      "first_ayah": 38,
+      "last_surah": 11,
+      "last_ayah": 45,
+      "juz": 12,
+      "hizb": 23
+    },
+    {
+      "page": 227,
+      "first_surah": 11,
+      "first_ayah": 46,
+      "last_surah": 11,
+      "last_ayah": 53,
+      "juz": 12,
+      "hizb": 23
+    },
+    {
+      "page": 228,
+      "first_surah": 11,
+      "first_ayah": 54,
+      "last_surah": 11,
+      "last_ayah": 61,
+      "juz": 12,
+      "hizb": 23
+    },
+    {
+      "page": 229,
+      "first_surah": 11,
+      "first_ayah": 62,
+      "last_surah": 11,
+      "last_ayah": 70,
+      "juz": 12,
+      "hizb": 23
+    },
+    {
+      "page": 230,
+      "first_surah": 11,
+      "first_ayah": 71,
+      "last_surah": 11,
+      "last_ayah": 80,
+      "juz": 12,
+      "hizb": 23
+    },
+    {
+      "page": 231,
+      "first_surah": 11,
+      "first_ayah": 81,
+      "last_surah": 11,
+      "last_ayah": 88,
+      "juz": 12,
+      "hizb": 23
+    },
+    {
+      "page": 232,
+      "first_surah": 11,
+      "first_ayah": 89,
+      "last_surah": 11,
+      "last_ayah": 97,
+      "juz": 12,
+      "hizb": 24
+    },
+    {
+      "page": 233,
+      "first_surah": 11,
+      "first_ayah": 98,
+      "last_surah": 11,
+      "last_ayah": 108,
+      "juz": 12,
+      "hizb": 24
+    },
+    {
+      "page": 234,
+      "first_surah": 11,
+      "first_ayah": 109,
+      "last_surah": 11,
+      "last_ayah": 117,
+      "juz": 12,
+      "hizb": 24
+    },
+    {
+      "page": 235,
+      "first_surah": 11,
+      "first_ayah": 118,
+      "last_surah": 12,
+      "last_ayah": 4,
+      "juz": 12,
+      "hizb": 24
+    },
+    {
+      "page": 236,
+      "first_surah": 12,
+      "first_ayah": 5,
+      "last_surah": 12,
+      "last_ayah": 14,
+      "juz": 12,
+      "hizb": 24
+    },
+    {
+      "page": 237,
+      "first_surah": 12,
+      "first_ayah": 15,
+      "last_surah": 12,
+      "last_ayah": 22,
+      "juz": 12,
+      "hizb": 24
+    },
+    {
+      "page": 238,
+      "first_surah": 12,
+      "first_ayah": 23,
+      "last_surah": 12,
+      "last_ayah": 30,
+      "juz": 12,
+      "hizb": 24
+    },
+    {
+      "page": 239,
+      "first_surah": 12,
+      "first_ayah": 31,
+      "last_surah": 12,
+      "last_ayah": 37,
+      "juz": 12,
+      "hizb": 24
+    },
+    {
+      "page": 240,
+      "first_surah": 12,
+      "first_ayah": 38,
+      "last_surah": 12,
+      "last_ayah": 43,
+      "juz": 12,
+      "hizb": 24
+    },
+    {
+      "page": 241,
+      "first_surah": 12,
+      "first_ayah": 44,
+      "last_surah": 12,
+      "last_ayah": 52,
+      "juz": 12,
+      "hizb": 24
+    },
+    {
+      "page": 242,
+      "first_surah": 12,
+      "first_ayah": 53,
+      "last_surah": 12,
+      "last_ayah": 63,
+      "juz": 13,
+      "hizb": 25
+    },
+    {
+      "page": 243,
+      "first_surah": 12,
+      "first_ayah": 64,
+      "last_surah": 12,
+      "last_ayah": 69,
+      "juz": 13,
+      "hizb": 25
+    },
+    {
+      "page": 244,
+      "first_surah": 12,
+      "first_ayah": 70,
+      "last_surah": 12,
+      "last_ayah": 78,
+      "juz": 13,
+      "hizb": 25
+    },
+    {
+      "page": 245,
+      "first_surah": 12,
+      "first_ayah": 79,
+      "last_surah": 12,
+      "last_ayah": 86,
+      "juz": 13,
+      "hizb": 25
+    },
+    {
+      "page": 246,
+      "first_surah": 12,
+      "first_ayah": 87,
+      "last_surah": 12,
+      "last_ayah": 95,
+      "juz": 13,
+      "hizb": 25
+    },
+    {
+      "page": 247,
+      "first_surah": 12,
+      "first_ayah": 96,
+      "last_surah": 12,
+      "last_ayah": 103,
+      "juz": 13,
+      "hizb": 25
+    },
+    {
+      "page": 248,
+      "first_surah": 12,
+      "first_ayah": 104,
+      "last_surah": 12,
+      "last_ayah": 111,
+      "juz": 13,
+      "hizb": 25
+    },
+    {
+      "page": 249,
+      "first_surah": 13,
+      "first_ayah": 1,
+      "last_surah": 13,
+      "last_ayah": 6,
+      "juz": 13,
+      "hizb": 25
+    },
+    {
+      "page": 250,
+      "first_surah": 13,
+      "first_ayah": 7,
+      "last_surah": 13,
+      "last_ayah": 14,
+      "juz": 13,
+      "hizb": 25
+    },
+    {
+      "page": 251,
+      "first_surah": 13,
+      "first_ayah": 15,
+      "last_surah": 13,
+      "last_ayah": 20,
+      "juz": 13,
+      "hizb": 25
+    },
+    {
+      "page": 252,
+      "first_surah": 13,
+      "first_ayah": 21,
+      "last_surah": 13,
+      "last_ayah": 29,
+      "juz": 13,
+      "hizb": 26
+    },
+    {
+      "page": 253,
+      "first_surah": 13,
+      "first_ayah": 30,
+      "last_surah": 13,
+      "last_ayah": 35,
+      "juz": 13,
+      "hizb": 26
+    },
+    {
+      "page": 254,
+      "first_surah": 13,
+      "first_ayah": 36,
+      "last_surah": 13,
+      "last_ayah": 43,
+      "juz": 13,
+      "hizb": 26
+    },
+    {
+      "page": 255,
+      "first_surah": 13,
+      "first_ayah": 44,
+      "last_surah": 14,
+      "last_ayah": 7,
+      "juz": 13,
+      "hizb": 26
+    },
+    {
+      "page": 256,
+      "first_surah": 14,
+      "first_ayah": 8,
+      "last_surah": 14,
+      "last_ayah": 13,
+      "juz": 13,
+      "hizb": 26
+    },
+    {
+      "page": 257,
+      "first_surah": 14,
+      "first_ayah": 14,
+      "last_surah": 14,
+      "last_ayah": 21,
+      "juz": 13,
+      "hizb": 26
+    },
+    {
+      "page": 258,
+      "first_surah": 14,
+      "first_ayah": 22,
+      "last_surah": 14,
+      "last_ayah": 26,
+      "juz": 13,
+      "hizb": 26
+    },
+    {
+      "page": 259,
+      "first_surah": 14,
+      "first_ayah": 27,
+      "last_surah": 14,
+      "last_ayah": 35,
+      "juz": 13,
+      "hizb": 26
+    },
+    {
+      "page": 260,
+      "first_surah": 14,
+      "first_ayah": 36,
+      "last_surah": 14,
+      "last_ayah": 44,
+      "juz": 13,
+      "hizb": 26
+    },
+    {
+      "page": 261,
+      "first_surah": 14,
+      "first_ayah": 45,
+      "last_surah": 14,
+      "last_ayah": 54,
+      "juz": 13,
+      "hizb": 26
+    },
+    {
+      "page": 262,
+      "first_surah": 15,
+      "first_ayah": 1,
+      "last_surah": 15,
+      "last_ayah": 15,
+      "juz": 14,
+      "hizb": 27
+    },
+    {
+      "page": 263,
+      "first_surah": 15,
+      "first_ayah": 16,
+      "last_surah": 15,
+      "last_ayah": 31,
+      "juz": 14,
+      "hizb": 27
+    },
+    {
+      "page": 264,
+      "first_surah": 15,
+      "first_ayah": 32,
+      "last_surah": 15,
+      "last_ayah": 51,
+      "juz": 14,
+      "hizb": 27
+    },
+    {
+      "page": 265,
+      "first_surah": 15,
+      "first_ayah": 52,
+      "last_surah": 15,
+      "last_ayah": 70,
+      "juz": 14,
+      "hizb": 27
+    },
+    {
+      "page": 266,
+      "first_surah": 15,
+      "first_ayah": 71,
+      "last_surah": 15,
+      "last_ayah": 90,
+      "juz": 14,
+      "hizb": 27
+    },
+    {
+      "page": 267,
+      "first_surah": 15,
+      "first_ayah": 91,
+      "last_surah": 16,
+      "last_ayah": 6,
+      "juz": 14,
+      "hizb": 27
+    },
+    {
+      "page": 268,
+      "first_surah": 16,
+      "first_ayah": 7,
+      "last_surah": 16,
+      "last_ayah": 14,
+      "juz": 14,
+      "hizb": 27
+    },
+    {
+      "page": 269,
+      "first_surah": 16,
+      "first_ayah": 15,
+      "last_surah": 16,
+      "last_ayah": 26,
+      "juz": 14,
+      "hizb": 27
+    },
+    {
+      "page": 270,
+      "first_surah": 16,
+      "first_ayah": 27,
+      "last_surah": 16,
+      "last_ayah": 34,
+      "juz": 14,
+      "hizb": 27
+    },
+    {
+      "page": 271,
+      "first_surah": 16,
+      "first_ayah": 35,
+      "last_surah": 16,
+      "last_ayah": 42,
+      "juz": 14,
+      "hizb": 27
+    },
+    {
+      "page": 272,
+      "first_surah": 16,
+      "first_ayah": 43,
+      "last_surah": 16,
+      "last_ayah": 54,
+      "juz": 14,
+      "hizb": 27
+    },
+    {
+      "page": 273,
+      "first_surah": 16,
+      "first_ayah": 55,
+      "last_surah": 16,
+      "last_ayah": 64,
+      "juz": 14,
+      "hizb": 28
+    },
+    {
+      "page": 274,
+      "first_surah": 16,
+      "first_ayah": 65,
+      "last_surah": 16,
+      "last_ayah": 72,
+      "juz": 14,
+      "hizb": 28
+    },
+    {
+      "page": 275,
+      "first_surah": 16,
+      "first_ayah": 73,
+      "last_surah": 16,
+      "last_ayah": 79,
+      "juz": 14,
+      "hizb": 28
+    },
+    {
+      "page": 276,
+      "first_surah": 16,
+      "first_ayah": 80,
+      "last_surah": 16,
+      "last_ayah": 87,
+      "juz": 14,
+      "hizb": 28
+    },
+    {
+      "page": 277,
+      "first_surah": 16,
+      "first_ayah": 88,
+      "last_surah": 16,
+      "last_ayah": 93,
+      "juz": 14,
+      "hizb": 28
+    },
+    {
+      "page": 278,
+      "first_surah": 16,
+      "first_ayah": 94,
+      "last_surah": 16,
+      "last_ayah": 102,
+      "juz": 14,
+      "hizb": 28
+    },
+    {
+      "page": 279,
+      "first_surah": 16,
+      "first_ayah": 103,
+      "last_surah": 16,
+      "last_ayah": 110,
+      "juz": 14,
+      "hizb": 28
+    },
+    {
+      "page": 280,
+      "first_surah": 16,
+      "first_ayah": 111,
+      "last_surah": 16,
+      "last_ayah": 118,
+      "juz": 14,
+      "hizb": 28
+    },
+    {
+      "page": 281,
+      "first_surah": 16,
+      "first_ayah": 119,
+      "last_surah": 16,
+      "last_ayah": 128,
+      "juz": 14,
+      "hizb": 28
+    },
+    {
+      "page": 282,
+      "first_surah": 17,
+      "first_ayah": 1,
+      "last_surah": 17,
+      "last_ayah": 7,
+      "juz": 15,
+      "hizb": 29
+    },
+    {
+      "page": 283,
+      "first_surah": 17,
+      "first_ayah": 8,
+      "last_surah": 17,
+      "last_ayah": 17,
+      "juz": 15,
+      "hizb": 29
+    },
+    {
+      "page": 284,
+      "first_surah": 17,
+      "first_ayah": 18,
+      "last_surah": 17,
+      "last_ayah": 27,
+      "juz": 15,
+      "hizb": 29
+    },
+    {
+      "page": 285,
+      "first_surah": 17,
+      "first_ayah": 28,
+      "last_surah": 17,
+      "last_ayah": 38,
+      "juz": 15,
+      "hizb": 29
+    },
+    {
+      "page": 286,
+      "first_surah": 17,
+      "first_ayah": 39,
+      "last_surah": 17,
+      "last_ayah": 49,
+      "juz": 15,
+      "hizb": 29
+    },
+    {
+      "page": 287,
+      "first_surah": 17,
+      "first_ayah": 50,
+      "last_surah": 17,
+      "last_ayah": 58,
+      "juz": 15,
+      "hizb": 29
+    },
+    {
+      "page": 288,
+      "first_surah": 17,
+      "first_ayah": 59,
+      "last_surah": 17,
+      "last_ayah": 66,
+      "juz": 15,
+      "hizb": 29
+    },
+    {
+      "page": 289,
+      "first_surah": 17,
+      "first_ayah": 67,
+      "last_surah": 17,
+      "last_ayah": 75,
+      "juz": 15,
+      "hizb": 29
+    },
+    {
+      "page": 290,
+      "first_surah": 17,
+      "first_ayah": 76,
+      "last_surah": 17,
+      "last_ayah": 86,
+      "juz": 15,
+      "hizb": 29
+    },
+    {
+      "page": 291,
+      "first_surah": 17,
+      "first_ayah": 87,
+      "last_surah": 17,
+      "last_ayah": 96,
+      "juz": 15,
+      "hizb": 29
+    },
+    {
+      "page": 292,
+      "first_surah": 17,
+      "first_ayah": 97,
+      "last_surah": 17,
+      "last_ayah": 104,
+      "juz": 15,
+      "hizb": 29
+    },
+    {
+      "page": 293,
+      "first_surah": 17,
+      "first_ayah": 105,
+      "last_surah": 18,
+      "last_ayah": 4,
+      "juz": 15,
+      "hizb": 30
+    },
+    {
+      "page": 294,
+      "first_surah": 18,
+      "first_ayah": 5,
+      "last_surah": 18,
+      "last_ayah": 15,
+      "juz": 15,
+      "hizb": 30
+    },
+    {
+      "page": 295,
+      "first_surah": 18,
+      "first_ayah": 16,
+      "last_surah": 18,
+      "last_ayah": 20,
+      "juz": 15,
+      "hizb": 30
+    },
+    {
+      "page": 296,
+      "first_surah": 18,
+      "first_ayah": 21,
+      "last_surah": 18,
+      "last_ayah": 27,
+      "juz": 15,
+      "hizb": 30
+    },
+    {
+      "page": 297,
+      "first_surah": 18,
+      "first_ayah": 28,
+      "last_surah": 18,
+      "last_ayah": 34,
+      "juz": 15,
+      "hizb": 30
+    },
+    {
+      "page": 298,
+      "first_surah": 18,
+      "first_ayah": 35,
+      "last_surah": 18,
+      "last_ayah": 44,
+      "juz": 15,
+      "hizb": 30
+    },
+    {
+      "page": 299,
+      "first_surah": 18,
+      "first_ayah": 45,
+      "last_surah": 18,
+      "last_ayah": 52,
+      "juz": 15,
+      "hizb": 30
+    },
+    {
+      "page": 300,
+      "first_surah": 18,
+      "first_ayah": 53,
+      "last_surah": 18,
+      "last_ayah": 60,
+      "juz": 15,
+      "hizb": 30
+    },
+    {
+      "page": 301,
+      "first_surah": 18,
+      "first_ayah": 61,
+      "last_surah": 18,
+      "last_ayah": 73,
+      "juz": 15,
+      "hizb": 30
+    },
+    {
+      "page": 302,
+      "first_surah": 18,
+      "first_ayah": 74,
+      "last_surah": 18,
+      "last_ayah": 82,
+      "juz": 16,
+      "hizb": 31
+    },
+    {
+      "page": 303,
+      "first_surah": 18,
+      "first_ayah": 83,
+      "last_surah": 18,
+      "last_ayah": 93,
+      "juz": 16,
+      "hizb": 31
+    },
+    {
+      "page": 304,
+      "first_surah": 18,
+      "first_ayah": 94,
+      "last_surah": 18,
+      "last_ayah": 105,
+      "juz": 16,
+      "hizb": 31
+    },
+    {
+      "page": 305,
+      "first_surah": 19,
+      "first_ayah": 1,
+      "last_surah": 19,
+      "last_ayah": 10,
+      "juz": 16,
+      "hizb": 31
+    },
+    {
+      "page": 306,
+      "first_surah": 19,
+      "first_ayah": 11,
+      "last_surah": 19,
+      "last_ayah": 24,
+      "juz": 16,
+      "hizb": 31
+    },
+    {
+      "page": 307,
+      "first_surah": 19,
+      "first_ayah": 25,
+      "last_surah": 19,
+      "last_ayah": 37,
+      "juz": 16,
+      "hizb": 31
+    },
+    {
+      "page": 308,
+      "first_surah": 19,
+      "first_ayah": 38,
+      "last_surah": 19,
+      "last_ayah": 51,
+      "juz": 16,
+      "hizb": 31
+    },
+    {
+      "page": 309,
+      "first_surah": 19,
+      "first_ayah": 52,
+      "last_surah": 19,
+      "last_ayah": 64,
+      "juz": 16,
+      "hizb": 31
+    },
+    {
+      "page": 310,
+      "first_surah": 19,
+      "first_ayah": 65,
+      "last_surah": 19,
+      "last_ayah": 77,
+      "juz": 16,
+      "hizb": 31
+    },
+    {
+      "page": 311,
+      "first_surah": 19,
+      "first_ayah": 78,
+      "last_surah": 19,
+      "last_ayah": 96,
+      "juz": 16,
+      "hizb": 31
+    },
+    {
+      "page": 312,
+      "first_surah": 19,
+      "first_ayah": 97,
+      "last_surah": 20,
+      "last_ayah": 11,
+      "juz": 16,
+      "hizb": 31
+    },
+    {
+      "page": 313,
+      "first_surah": 20,
+      "first_ayah": 12,
+      "last_surah": 20,
+      "last_ayah": 36,
+      "juz": 16,
+      "hizb": 32
+    },
+    {
+      "page": 314,
+      "first_surah": 20,
+      "first_ayah": 37,
+      "last_surah": 20,
+      "last_ayah": 50,
+      "juz": 16,
+      "hizb": 32
+    },
+    {
+      "page": 315,
+      "first_surah": 20,
+      "first_ayah": 51,
+      "last_surah": 20,
+      "last_ayah": 63,
+      "juz": 16,
+      "hizb": 32
+    },
+    {
+      "page": 316,
+      "first_surah": 20,
+      "first_ayah": 64,
+      "last_surah": 20,
+      "last_ayah": 75,
+      "juz": 16,
+      "hizb": 32
+    },
+    {
+      "page": 317,
+      "first_surah": 20,
+      "first_ayah": 76,
+      "last_surah": 20,
+      "last_ayah": 86,
+      "juz": 16,
+      "hizb": 32
+    },
+    {
+      "page": 318,
+      "first_surah": 20,
+      "first_ayah": 87,
+      "last_surah": 20,
+      "last_ayah": 96,
+      "juz": 16,
+      "hizb": 32
+    },
+    {
+      "page": 319,
+      "first_surah": 20,
+      "first_ayah": 97,
+      "last_surah": 20,
+      "last_ayah": 110,
+      "juz": 16,
+      "hizb": 32
+    },
+    {
+      "page": 320,
+      "first_surah": 20,
+      "first_ayah": 111,
+      "last_surah": 20,
+      "last_ayah": 123,
+      "juz": 16,
+      "hizb": 32
+    },
+    {
+      "page": 321,
+      "first_surah": 20,
+      "first_ayah": 124,
+      "last_surah": 20,
+      "last_ayah": 134,
+      "juz": 16,
+      "hizb": 32
+    },
+    {
+      "page": 322,
+      "first_surah": 21,
+      "first_ayah": 1,
+      "last_surah": 21,
+      "last_ayah": 10,
+      "juz": 17,
+      "hizb": 33
+    },
+    {
+      "page": 323,
+      "first_surah": 21,
+      "first_ayah": 11,
+      "last_surah": 21,
+      "last_ayah": 24,
+      "juz": 17,
+      "hizb": 33
+    },
+    {
+      "page": 324,
+      "first_surah": 21,
+      "first_ayah": 25,
+      "last_surah": 21,
+      "last_ayah": 35,
+      "juz": 17,
+      "hizb": 33
+    },
+    {
+      "page": 325,
+      "first_surah": 21,
+      "first_ayah": 36,
+      "last_surah": 21,
+      "last_ayah": 44,
+      "juz": 17,
+      "hizb": 33
+    },
+    {
+      "page": 326,
+      "first_surah": 21,
+      "first_ayah": 45,
+      "last_surah": 21,
+      "last_ayah": 57,
+      "juz": 17,
+      "hizb": 33
+    },
+    {
+      "page": 327,
+      "first_surah": 21,
+      "first_ayah": 58,
+      "last_surah": 21,
+      "last_ayah": 71,
+      "juz": 17,
+      "hizb": 33
+    },
+    {
+      "page": 328,
+      "first_surah": 21,
+      "first_ayah": 72,
+      "last_surah": 21,
+      "last_ayah": 80,
+      "juz": 17,
+      "hizb": 33
+    },
+    {
+      "page": 329,
+      "first_surah": 21,
+      "first_ayah": 81,
+      "last_surah": 21,
+      "last_ayah": 89,
+      "juz": 17,
+      "hizb": 33
+    },
+    {
+      "page": 330,
+      "first_surah": 21,
+      "first_ayah": 90,
+      "last_surah": 21,
+      "last_ayah": 100,
+      "juz": 17,
+      "hizb": 33
+    },
+    {
+      "page": 331,
+      "first_surah": 21,
+      "first_ayah": 101,
+      "last_surah": 21,
+      "last_ayah": 111,
+      "juz": 17,
+      "hizb": 33
+    },
+    {
+      "page": 332,
+      "first_surah": 22,
+      "first_ayah": 1,
+      "last_surah": 22,
+      "last_ayah": 5,
+      "juz": 17,
+      "hizb": 34
+    },
+    {
+      "page": 333,
+      "first_surah": 22,
+      "first_ayah": 6,
+      "last_surah": 22,
+      "last_ayah": 15,
+      "juz": 17,
+      "hizb": 34
+    },
+    {
+      "page": 334,
+      "first_surah": 22,
+      "first_ayah": 16,
+      "last_surah": 22,
+      "last_ayah": 21,
+      "juz": 17,
+      "hizb": 34
+    },
+    {
+      "page": 335,
+      "first_surah": 22,
+      "first_ayah": 22,
+      "last_surah": 22,
+      "last_ayah": 28,
+      "juz": 17,
+      "hizb": 34
+    },
+    {
+      "page": 336,
+      "first_surah": 22,
+      "first_ayah": 29,
+      "last_surah": 22,
+      "last_ayah": 36,
+      "juz": 17,
+      "hizb": 34
+    },
+    {
+      "page": 337,
+      "first_surah": 22,
+      "first_ayah": 37,
+      "last_surah": 22,
+      "last_ayah": 44,
+      "juz": 17,
+      "hizb": 34
+    },
+    {
+      "page": 338,
+      "first_surah": 22,
+      "first_ayah": 45,
+      "last_surah": 22,
+      "last_ayah": 53,
+      "juz": 17,
+      "hizb": 34
+    },
+    {
+      "page": 339,
+      "first_surah": 22,
+      "first_ayah": 54,
+      "last_surah": 22,
+      "last_ayah": 62,
+      "juz": 17,
+      "hizb": 34
+    },
+    {
+      "page": 340,
+      "first_surah": 22,
+      "first_ayah": 63,
+      "last_surah": 22,
+      "last_ayah": 70,
+      "juz": 17,
+      "hizb": 34
+    },
+    {
+      "page": 341,
+      "first_surah": 22,
+      "first_ayah": 71,
+      "last_surah": 22,
+      "last_ayah": 76,
+      "juz": 17,
+      "hizb": 34
+    },
+    {
+      "page": 342,
+      "first_surah": 23,
+      "first_ayah": 1,
+      "last_surah": 23,
+      "last_ayah": 17,
+      "juz": 18,
+      "hizb": 35
+    },
+    {
+      "page": 343,
+      "first_surah": 23,
+      "first_ayah": 18,
+      "last_surah": 23,
+      "last_ayah": 27,
+      "juz": 18,
+      "hizb": 35
+    },
+    {
+      "page": 344,
+      "first_surah": 23,
+      "first_ayah": 28,
+      "last_surah": 23,
+      "last_ayah": 42,
+      "juz": 18,
+      "hizb": 35
+    },
+    {
+      "page": 345,
+      "first_surah": 23,
+      "first_ayah": 43,
+      "last_surah": 23,
+      "last_ayah": 60,
+      "juz": 18,
+      "hizb": 35
+    },
+    {
+      "page": 346,
+      "first_surah": 23,
+      "first_ayah": 61,
+      "last_surah": 23,
+      "last_ayah": 75,
+      "juz": 18,
+      "hizb": 35
+    },
+    {
+      "page": 347,
+      "first_surah": 23,
+      "first_ayah": 76,
+      "last_surah": 23,
+      "last_ayah": 90,
+      "juz": 18,
+      "hizb": 35
+    },
+    {
+      "page": 348,
+      "first_surah": 23,
+      "first_ayah": 91,
+      "last_surah": 23,
+      "last_ayah": 105,
+      "juz": 18,
+      "hizb": 35
+    },
+    {
+      "page": 349,
+      "first_surah": 23,
+      "first_ayah": 106,
+      "last_surah": 23,
+      "last_ayah": 119,
+      "juz": 18,
+      "hizb": 35
+    },
+    {
+      "page": 350,
+      "first_surah": 24,
+      "first_ayah": 1,
+      "last_surah": 24,
+      "last_ayah": 10,
+      "juz": 18,
+      "hizb": 35
+    },
+    {
+      "page": 351,
+      "first_surah": 24,
+      "first_ayah": 11,
+      "last_surah": 24,
+      "last_ayah": 20,
+      "juz": 18,
+      "hizb": 35
+    },
+    {
+      "page": 352,
+      "first_surah": 24,
+      "first_ayah": 21,
+      "last_surah": 24,
+      "last_ayah": 27,
+      "juz": 18,
+      "hizb": 36
+    },
+    {
+      "page": 353,
+      "first_surah": 24,
+      "first_ayah": 28,
+      "last_surah": 24,
+      "last_ayah": 31,
+      "juz": 18,
+      "hizb": 36
+    },
+    {
+      "page": 354,
+      "first_surah": 24,
+      "first_ayah": 32,
+      "last_surah": 24,
+      "last_ayah": 36,
+      "juz": 18,
+      "hizb": 36
+    },
+    {
+      "page": 355,
+      "first_surah": 24,
+      "first_ayah": 37,
+      "last_surah": 24,
+      "last_ayah": 42,
+      "juz": 18,
+      "hizb": 36
+    },
+    {
+      "page": 356,
+      "first_surah": 24,
+      "first_ayah": 43,
+      "last_surah": 24,
+      "last_ayah": 51,
+      "juz": 18,
+      "hizb": 36
+    },
+    {
+      "page": 357,
+      "first_surah": 24,
+      "first_ayah": 52,
+      "last_surah": 24,
+      "last_ayah": 56,
+      "juz": 18,
+      "hizb": 36
+    },
+    {
+      "page": 358,
+      "first_surah": 24,
+      "first_ayah": 57,
+      "last_surah": 24,
+      "last_ayah": 59,
+      "juz": 18,
+      "hizb": 36
+    },
+    {
+      "page": 359,
+      "first_surah": 24,
+      "first_ayah": 60,
+      "last_surah": 25,
+      "last_ayah": 2,
+      "juz": 18,
+      "hizb": 36
+    },
+    {
+      "page": 360,
+      "first_surah": 25,
+      "first_ayah": 3,
+      "last_surah": 25,
+      "last_ayah": 11,
+      "juz": 18,
+      "hizb": 36
+    },
+    {
+      "page": 361,
+      "first_surah": 25,
+      "first_ayah": 12,
+      "last_surah": 25,
+      "last_ayah": 20,
+      "juz": 18,
+      "hizb": 36
+    },
+    {
+      "page": 362,
+      "first_surah": 25,
+      "first_ayah": 21,
+      "last_surah": 25,
+      "last_ayah": 32,
+      "juz": 19,
+      "hizb": 37
+    },
+    {
+      "page": 363,
+      "first_surah": 25,
+      "first_ayah": 33,
+      "last_surah": 25,
+      "last_ayah": 43,
+      "juz": 19,
+      "hizb": 37
+    },
+    {
+      "page": 364,
+      "first_surah": 25,
+      "first_ayah": 44,
+      "last_surah": 25,
+      "last_ayah": 55,
+      "juz": 19,
+      "hizb": 37
+    },
+    {
+      "page": 365,
+      "first_surah": 25,
+      "first_ayah": 56,
+      "last_surah": 25,
+      "last_ayah": 67,
+      "juz": 19,
+      "hizb": 37
+    },
+    {
+      "page": 366,
+      "first_surah": 25,
+      "first_ayah": 68,
+      "last_surah": 25,
+      "last_ayah": 77,
+      "juz": 19,
+      "hizb": 37
+    },
+    {
+      "page": 367,
+      "first_surah": 26,
+      "first_ayah": 1,
+      "last_surah": 26,
+      "last_ayah": 18,
+      "juz": 19,
+      "hizb": 37
+    },
+    {
+      "page": 368,
+      "first_surah": 26,
+      "first_ayah": 19,
+      "last_surah": 26,
+      "last_ayah": 38,
+      "juz": 19,
+      "hizb": 37
+    },
+    {
+      "page": 369,
+      "first_surah": 26,
+      "first_ayah": 39,
+      "last_surah": 26,
+      "last_ayah": 60,
+      "juz": 19,
+      "hizb": 37
+    },
+    {
+      "page": 370,
+      "first_surah": 26,
+      "first_ayah": 61,
+      "last_surah": 26,
+      "last_ayah": 83,
+      "juz": 19,
+      "hizb": 37
+    },
+    {
+      "page": 371,
+      "first_surah": 26,
+      "first_ayah": 84,
+      "last_surah": 26,
+      "last_ayah": 111,
+      "juz": 19,
+      "hizb": 37
+    },
+    {
+      "page": 372,
+      "first_surah": 26,
+      "first_ayah": 112,
+      "last_surah": 26,
+      "last_ayah": 136,
+      "juz": 19,
+      "hizb": 38
+    },
+    {
+      "page": 373,
+      "first_surah": 26,
+      "first_ayah": 137,
+      "last_surah": 26,
+      "last_ayah": 159,
+      "juz": 19,
+      "hizb": 38
+    },
+    {
+      "page": 374,
+      "first_surah": 26,
+      "first_ayah": 160,
+      "last_surah": 26,
+      "last_ayah": 183,
+      "juz": 19,
+      "hizb": 38
+    },
+    {
+      "page": 375,
+      "first_surah": 26,
+      "first_ayah": 184,
+      "last_surah": 26,
+      "last_ayah": 206,
+      "juz": 19,
+      "hizb": 38
+    },
+    {
+      "page": 376,
+      "first_surah": 26,
+      "first_ayah": 207,
+      "last_surah": 26,
+      "last_ayah": 226,
+      "juz": 19,
+      "hizb": 38
+    },
+    {
+      "page": 377,
+      "first_surah": 27,
+      "first_ayah": 1,
+      "last_surah": 27,
+      "last_ayah": 13,
+      "juz": 19,
+      "hizb": 38
+    },
+    {
+      "page": 378,
+      "first_surah": 27,
+      "first_ayah": 14,
+      "last_surah": 27,
+      "last_ayah": 22,
+      "juz": 19,
+      "hizb": 38
+    },
+    {
+      "page": 379,
+      "first_surah": 27,
+      "first_ayah": 23,
+      "last_surah": 27,
+      "last_ayah": 36,
+      "juz": 19,
+      "hizb": 38
+    },
+    {
+      "page": 380,
+      "first_surah": 27,
+      "first_ayah": 37,
+      "last_surah": 27,
+      "last_ayah": 46,
+      "juz": 19,
+      "hizb": 38
+    },
+    {
+      "page": 381,
+      "first_surah": 27,
+      "first_ayah": 47,
+      "last_surah": 27,
+      "last_ayah": 57,
+      "juz": 19,
+      "hizb": 38
+    },
+    {
+      "page": 382,
+      "first_surah": 27,
+      "first_ayah": 58,
+      "last_surah": 27,
+      "last_ayah": 65,
+      "juz": 20,
+      "hizb": 39
+    },
+    {
+      "page": 383,
+      "first_surah": 27,
+      "first_ayah": 66,
+      "last_surah": 27,
+      "last_ayah": 78,
+      "juz": 20,
+      "hizb": 39
+    },
+    {
+      "page": 384,
+      "first_surah": 27,
+      "first_ayah": 79,
+      "last_surah": 27,
+      "last_ayah": 90,
+      "juz": 20,
+      "hizb": 39
+    },
+    {
+      "page": 385,
+      "first_surah": 27,
+      "first_ayah": 91,
+      "last_surah": 28,
+      "last_ayah": 4,
+      "juz": 20,
+      "hizb": 39
+    },
+    {
+      "page": 386,
+      "first_surah": 28,
+      "first_ayah": 5,
+      "last_surah": 28,
+      "last_ayah": 12,
+      "juz": 20,
+      "hizb": 39
+    },
+    {
+      "page": 387,
+      "first_surah": 28,
+      "first_ayah": 13,
+      "last_surah": 28,
+      "last_ayah": 20,
+      "juz": 20,
+      "hizb": 39
+    },
+    {
+      "page": 388,
+      "first_surah": 28,
+      "first_ayah": 21,
+      "last_surah": 28,
+      "last_ayah": 28,
+      "juz": 20,
+      "hizb": 39
+    },
+    {
+      "page": 389,
+      "first_surah": 28,
+      "first_ayah": 29,
+      "last_surah": 28,
+      "last_ayah": 35,
+      "juz": 20,
+      "hizb": 39
+    },
+    {
+      "page": 390,
+      "first_surah": 28,
+      "first_ayah": 36,
+      "last_surah": 28,
+      "last_ayah": 43,
+      "juz": 20,
+      "hizb": 39
+    },
+    {
+      "page": 391,
+      "first_surah": 28,
+      "first_ayah": 44,
+      "last_surah": 28,
+      "last_ayah": 50,
+      "juz": 20,
+      "hizb": 39
+    },
+    {
+      "page": 392,
+      "first_surah": 28,
+      "first_ayah": 51,
+      "last_surah": 28,
+      "last_ayah": 59,
+      "juz": 20,
+      "hizb": 40
+    },
+    {
+      "page": 393,
+      "first_surah": 28,
+      "first_ayah": 60,
+      "last_surah": 28,
+      "last_ayah": 70,
+      "juz": 20,
+      "hizb": 40
+    },
+    {
+      "page": 394,
+      "first_surah": 28,
+      "first_ayah": 71,
+      "last_surah": 28,
+      "last_ayah": 77,
+      "juz": 20,
+      "hizb": 40
+    },
+    {
+      "page": 395,
+      "first_surah": 28,
+      "first_ayah": 78,
+      "last_surah": 28,
+      "last_ayah": 84,
+      "juz": 20,
+      "hizb": 40
+    },
+    {
+      "page": 396,
+      "first_surah": 28,
+      "first_ayah": 85,
+      "last_surah": 29,
+      "last_ayah": 5,
+      "juz": 20,
+      "hizb": 40
+    },
+    {
+      "page": 397,
+      "first_surah": 29,
+      "first_ayah": 6,
+      "last_surah": 29,
+      "last_ayah": 13,
+      "juz": 20,
+      "hizb": 40
+    },
+    {
+      "page": 398,
+      "first_surah": 29,
+      "first_ayah": 14,
+      "last_surah": 29,
+      "last_ayah": 22,
+      "juz": 20,
+      "hizb": 40
+    },
+    {
+      "page": 399,
+      "first_surah": 29,
+      "first_ayah": 23,
+      "last_surah": 29,
+      "last_ayah": 30,
+      "juz": 20,
+      "hizb": 40
+    },
+    {
+      "page": 400,
+      "first_surah": 29,
+      "first_ayah": 31,
+      "last_surah": 29,
+      "last_ayah": 38,
+      "juz": 20,
+      "hizb": 40
+    },
+    {
+      "page": 401,
+      "first_surah": 29,
+      "first_ayah": 39,
+      "last_surah": 29,
+      "last_ayah": 45,
+      "juz": 20,
+      "hizb": 40
+    },
+    {
+      "page": 402,
+      "first_surah": 29,
+      "first_ayah": 46,
+      "last_surah": 29,
+      "last_ayah": 52,
+      "juz": 21,
+      "hizb": 41
+    },
+    {
+      "page": 403,
+      "first_surah": 29,
+      "first_ayah": 53,
+      "last_surah": 29,
+      "last_ayah": 63,
+      "juz": 21,
+      "hizb": 41
+    },
+    {
+      "page": 404,
+      "first_surah": 29,
+      "first_ayah": 64,
+      "last_surah": 30,
+      "last_ayah": 4,
+      "juz": 21,
+      "hizb": 41
+    },
+    {
+      "page": 405,
+      "first_surah": 30,
+      "first_ayah": 5,
+      "last_surah": 30,
+      "last_ayah": 14,
+      "juz": 21,
+      "hizb": 41
+    },
+    {
+      "page": 406,
+      "first_surah": 30,
+      "first_ayah": 15,
+      "last_surah": 30,
+      "last_ayah": 23,
+      "juz": 21,
+      "hizb": 41
+    },
+    {
+      "page": 407,
+      "first_surah": 30,
+      "first_ayah": 24,
+      "last_surah": 30,
+      "last_ayah": 31,
+      "juz": 21,
+      "hizb": 41
+    },
+    {
+      "page": 408,
+      "first_surah": 30,
+      "first_ayah": 32,
+      "last_surah": 30,
+      "last_ayah": 40,
+      "juz": 21,
+      "hizb": 41
+    },
+    {
+      "page": 409,
+      "first_surah": 30,
+      "first_ayah": 41,
+      "last_surah": 30,
+      "last_ayah": 49,
+      "juz": 21,
+      "hizb": 41
+    },
+    {
+      "page": 410,
+      "first_surah": 30,
+      "first_ayah": 50,
+      "last_surah": 30,
+      "last_ayah": 59,
+      "juz": 21,
+      "hizb": 41
+    },
+    {
+      "page": 411,
+      "first_surah": 31,
+      "first_ayah": 1,
+      "last_surah": 31,
+      "last_ayah": 10,
+      "juz": 21,
+      "hizb": 41
+    },
+    {
+      "page": 412,
+      "first_surah": 31,
+      "first_ayah": 11,
+      "last_surah": 31,
+      "last_ayah": 18,
+      "juz": 21,
+      "hizb": 41
+    },
+    {
+      "page": 413,
+      "first_surah": 31,
+      "first_ayah": 19,
+      "last_surah": 31,
+      "last_ayah": 27,
+      "juz": 21,
+      "hizb": 41
+    },
+    {
+      "page": 414,
+      "first_surah": 31,
+      "first_ayah": 28,
+      "last_surah": 31,
+      "last_ayah": 33,
+      "juz": 21,
+      "hizb": 42
+    },
+    {
+      "page": 415,
+      "first_surah": 32,
+      "first_ayah": 1,
+      "last_surah": 32,
+      "last_ayah": 11,
+      "juz": 21,
+      "hizb": 42
+    },
+    {
+      "page": 416,
+      "first_surah": 32,
+      "first_ayah": 12,
+      "last_surah": 32,
+      "last_ayah": 20,
+      "juz": 21,
+      "hizb": 42
+    },
+    {
+      "page": 417,
+      "first_surah": 32,
+      "first_ayah": 21,
+      "last_surah": 32,
+      "last_ayah": 30,
+      "juz": 21,
+      "hizb": 42
+    },
+    {
+      "page": 418,
+      "first_surah": 33,
+      "first_ayah": 1,
+      "last_surah": 33,
+      "last_ayah": 6,
+      "juz": 21,
+      "hizb": 42
+    },
+    {
+      "page": 419,
+      "first_surah": 33,
+      "first_ayah": 7,
+      "last_surah": 33,
+      "last_ayah": 15,
+      "juz": 21,
+      "hizb": 42
+    },
+    {
+      "page": 420,
+      "first_surah": 33,
+      "first_ayah": 16,
+      "last_surah": 33,
+      "last_ayah": 22,
+      "juz": 21,
+      "hizb": 42
+    },
+    {
+      "page": 421,
+      "first_surah": 33,
+      "first_ayah": 23,
+      "last_surah": 33,
+      "last_ayah": 30,
+      "juz": 21,
+      "hizb": 42
+    },
+    {
+      "page": 422,
+      "first_surah": 33,
+      "first_ayah": 31,
+      "last_surah": 33,
+      "last_ayah": 35,
+      "juz": 22,
+      "hizb": 43
+    },
+    {
+      "page": 423,
+      "first_surah": 33,
+      "first_ayah": 36,
+      "last_surah": 33,
+      "last_ayah": 43,
+      "juz": 22,
+      "hizb": 43
+    },
+    {
+      "page": 424,
+      "first_surah": 33,
+      "first_ayah": 44,
+      "last_surah": 33,
+      "last_ayah": 50,
+      "juz": 22,
+      "hizb": 43
+    },
+    {
+      "page": 425,
+      "first_surah": 33,
+      "first_ayah": 51,
+      "last_surah": 33,
+      "last_ayah": 54,
+      "juz": 22,
+      "hizb": 43
+    },
+    {
+      "page": 426,
+      "first_surah": 33,
+      "first_ayah": 55,
+      "last_surah": 33,
+      "last_ayah": 62,
+      "juz": 22,
+      "hizb": 43
+    },
+    {
+      "page": 427,
+      "first_surah": 33,
+      "first_ayah": 63,
+      "last_surah": 33,
+      "last_ayah": 73,
+      "juz": 22,
+      "hizb": 43
+    },
+    {
+      "page": 428,
+      "first_surah": 34,
+      "first_ayah": 1,
+      "last_surah": 34,
+      "last_ayah": 7,
+      "juz": 22,
+      "hizb": 43
+    },
+    {
+      "page": 429,
+      "first_surah": 34,
+      "first_ayah": 8,
+      "last_surah": 34,
+      "last_ayah": 14,
+      "juz": 22,
+      "hizb": 43
+    },
+    {
+      "page": 430,
+      "first_surah": 34,
+      "first_ayah": 15,
+      "last_surah": 34,
+      "last_ayah": 22,
+      "juz": 22,
+      "hizb": 43
+    },
+    {
+      "page": 431,
+      "first_surah": 34,
+      "first_ayah": 23,
+      "last_surah": 34,
+      "last_ayah": 31,
+      "juz": 22,
+      "hizb": 43
+    },
+    {
+      "page": 432,
+      "first_surah": 34,
+      "first_ayah": 32,
+      "last_surah": 34,
+      "last_ayah": 39,
+      "juz": 22,
+      "hizb": 44
+    },
+    {
+      "page": 433,
+      "first_surah": 34,
+      "first_ayah": 40,
+      "last_surah": 34,
+      "last_ayah": 48,
+      "juz": 22,
+      "hizb": 44
+    },
+    {
+      "page": 434,
+      "first_surah": 34,
+      "first_ayah": 49,
+      "last_surah": 35,
+      "last_ayah": 3,
+      "juz": 22,
+      "hizb": 44
+    },
+    {
+      "page": 435,
+      "first_surah": 35,
+      "first_ayah": 4,
+      "last_surah": 35,
+      "last_ayah": 11,
+      "juz": 22,
+      "hizb": 44
+    },
+    {
+      "page": 436,
+      "first_surah": 35,
+      "first_ayah": 12,
+      "last_surah": 35,
+      "last_ayah": 18,
+      "juz": 22,
+      "hizb": 44
+    },
+    {
+      "page": 437,
+      "first_surah": 35,
+      "first_ayah": 19,
+      "last_surah": 35,
+      "last_ayah": 30,
+      "juz": 22,
+      "hizb": 44
+    },
+    {
+      "page": 438,
+      "first_surah": 35,
+      "first_ayah": 31,
+      "last_surah": 35,
+      "last_ayah": 38,
+      "juz": 22,
+      "hizb": 44
+    },
+    {
+      "page": 439,
+      "first_surah": 35,
+      "first_ayah": 39,
+      "last_surah": 35,
+      "last_ayah": 45,
+      "juz": 22,
+      "hizb": 44
+    },
+    {
+      "page": 440,
+      "first_surah": 35,
+      "first_ayah": 46,
+      "last_surah": 36,
+      "last_ayah": 11,
+      "juz": 22,
+      "hizb": 44
+    },
+    {
+      "page": 441,
+      "first_surah": 36,
+      "first_ayah": 12,
+      "last_surah": 36,
+      "last_ayah": 26,
+      "juz": 22,
+      "hizb": 44
+    },
+    {
+      "page": 442,
+      "first_surah": 36,
+      "first_ayah": 27,
+      "last_surah": 36,
+      "last_ayah": 39,
+      "juz": 23,
+      "hizb": 45
+    },
+    {
+      "page": 443,
+      "first_surah": 36,
+      "first_ayah": 40,
+      "last_surah": 36,
+      "last_ayah": 53,
+      "juz": 23,
+      "hizb": 45
+    },
+    {
+      "page": 444,
+      "first_surah": 36,
+      "first_ayah": 54,
+      "last_surah": 36,
+      "last_ayah": 69,
+      "juz": 23,
+      "hizb": 45
+    },
+    {
+      "page": 445,
+      "first_surah": 36,
+      "first_ayah": 70,
+      "last_surah": 36,
+      "last_ayah": 82,
+      "juz": 23,
+      "hizb": 45
+    },
+    {
+      "page": 446,
+      "first_surah": 37,
+      "first_ayah": 1,
+      "last_surah": 37,
+      "last_ayah": 24,
+      "juz": 23,
+      "hizb": 45
+    },
+    {
+      "page": 447,
+      "first_surah": 37,
+      "first_ayah": 25,
+      "last_surah": 37,
+      "last_ayah": 51,
+      "juz": 23,
+      "hizb": 45
+    },
+    {
+      "page": 448,
+      "first_surah": 37,
+      "first_ayah": 52,
+      "last_surah": 37,
+      "last_ayah": 76,
+      "juz": 23,
+      "hizb": 45
+    },
+    {
+      "page": 449,
+      "first_surah": 37,
+      "first_ayah": 77,
+      "last_surah": 37,
+      "last_ayah": 102,
+      "juz": 23,
+      "hizb": 45
+    },
+    {
+      "page": 450,
+      "first_surah": 37,
+      "first_ayah": 103,
+      "last_surah": 37,
+      "last_ayah": 126,
+      "juz": 23,
+      "hizb": 45
+    },
+    {
+      "page": 451,
+      "first_surah": 37,
+      "first_ayah": 127,
+      "last_surah": 37,
+      "last_ayah": 153,
+      "juz": 23,
+      "hizb": 45
+    },
+    {
+      "page": 452,
+      "first_surah": 37,
+      "first_ayah": 154,
+      "last_surah": 37,
+      "last_ayah": 182,
+      "juz": 23,
+      "hizb": 46
+    },
+    {
+      "page": 453,
+      "first_surah": 38,
+      "first_ayah": 1,
+      "last_surah": 38,
+      "last_ayah": 15,
+      "juz": 23,
+      "hizb": 46
+    },
+    {
+      "page": 454,
+      "first_surah": 38,
+      "first_ayah": 16,
+      "last_surah": 38,
+      "last_ayah": 25,
+      "juz": 23,
+      "hizb": 46
+    },
+    {
+      "page": 455,
+      "first_surah": 38,
+      "first_ayah": 26,
+      "last_surah": 38,
+      "last_ayah": 41,
+      "juz": 23,
+      "hizb": 46
+    },
+    {
+      "page": 456,
+      "first_surah": 38,
+      "first_ayah": 42,
+      "last_surah": 38,
+      "last_ayah": 60,
+      "juz": 23,
+      "hizb": 46
+    },
+    {
+      "page": 457,
+      "first_surah": 38,
+      "first_ayah": 61,
+      "last_surah": 38,
+      "last_ayah": 82,
+      "juz": 23,
+      "hizb": 46
+    },
+    {
+      "page": 458,
+      "first_surah": 38,
+      "first_ayah": 83,
+      "last_surah": 39,
+      "last_ayah": 6,
+      "juz": 23,
+      "hizb": 46
+    },
+    {
+      "page": 459,
+      "first_surah": 39,
+      "first_ayah": 7,
+      "last_surah": 39,
+      "last_ayah": 11,
+      "juz": 23,
+      "hizb": 46
+    },
+    {
+      "page": 460,
+      "first_surah": 39,
+      "first_ayah": 12,
+      "last_surah": 39,
+      "last_ayah": 20,
+      "juz": 23,
+      "hizb": 46
+    },
+    {
+      "page": 461,
+      "first_surah": 39,
+      "first_ayah": 21,
+      "last_surah": 39,
+      "last_ayah": 30,
+      "juz": 23,
+      "hizb": 46
+    },
+    {
+      "page": 462,
+      "first_surah": 39,
+      "first_ayah": 31,
+      "last_surah": 39,
+      "last_ayah": 37,
+      "juz": 24,
+      "hizb": 47
+    },
+    {
+      "page": 463,
+      "first_surah": 39,
+      "first_ayah": 38,
+      "last_surah": 39,
+      "last_ayah": 44,
+      "juz": 24,
+      "hizb": 47
+    },
+    {
+      "page": 464,
+      "first_surah": 39,
+      "first_ayah": 45,
+      "last_surah": 39,
+      "last_ayah": 53,
+      "juz": 24,
+      "hizb": 47
+    },
+    {
+      "page": 465,
+      "first_surah": 39,
+      "first_ayah": 54,
+      "last_surah": 39,
+      "last_ayah": 64,
+      "juz": 24,
+      "hizb": 47
+    },
+    {
+      "page": 466,
+      "first_surah": 39,
+      "first_ayah": 65,
+      "last_surah": 39,
+      "last_ayah": 71,
+      "juz": 24,
+      "hizb": 47
+    },
+    {
+      "page": 467,
+      "first_surah": 39,
+      "first_ayah": 72,
+      "last_surah": 40,
+      "last_ayah": 6,
+      "juz": 24,
+      "hizb": 47
+    },
+    {
+      "page": 468,
+      "first_surah": 40,
+      "first_ayah": 7,
+      "last_surah": 40,
+      "last_ayah": 15,
+      "juz": 24,
+      "hizb": 47
+    },
+    {
+      "page": 469,
+      "first_surah": 40,
+      "first_ayah": 16,
+      "last_surah": 40,
+      "last_ayah": 25,
+      "juz": 24,
+      "hizb": 47
+    },
+    {
+      "page": 470,
+      "first_surah": 40,
+      "first_ayah": 26,
+      "last_surah": 40,
+      "last_ayah": 33,
+      "juz": 24,
+      "hizb": 47
+    },
+    {
+      "page": 471,
+      "first_surah": 40,
+      "first_ayah": 34,
+      "last_surah": 40,
+      "last_ayah": 40,
+      "juz": 24,
+      "hizb": 47
+    },
+    {
+      "page": 472,
+      "first_surah": 40,
+      "first_ayah": 41,
+      "last_surah": 40,
+      "last_ayah": 49,
+      "juz": 24,
+      "hizb": 48
+    },
+    {
+      "page": 473,
+      "first_surah": 40,
+      "first_ayah": 50,
+      "last_surah": 40,
+      "last_ayah": 58,
+      "juz": 24,
+      "hizb": 48
+    },
+    {
+      "page": 474,
+      "first_surah": 40,
+      "first_ayah": 59,
+      "last_surah": 40,
+      "last_ayah": 66,
+      "juz": 24,
+      "hizb": 48
+    },
+    {
+      "page": 475,
+      "first_surah": 40,
+      "first_ayah": 67,
+      "last_surah": 40,
+      "last_ayah": 76,
+      "juz": 24,
+      "hizb": 48
+    },
+    {
+      "page": 476,
+      "first_surah": 40,
+      "first_ayah": 77,
+      "last_surah": 40,
+      "last_ayah": 84,
+      "juz": 24,
+      "hizb": 48
+    },
+    {
+      "page": 477,
+      "first_surah": 41,
+      "first_ayah": 1,
+      "last_surah": 41,
+      "last_ayah": 10,
+      "juz": 24,
+      "hizb": 48
+    },
+    {
+      "page": 478,
+      "first_surah": 41,
+      "first_ayah": 11,
+      "last_surah": 41,
+      "last_ayah": 19,
+      "juz": 24,
+      "hizb": 48
+    },
+    {
+      "page": 479,
+      "first_surah": 41,
+      "first_ayah": 20,
+      "last_surah": 41,
+      "last_ayah": 28,
+      "juz": 24,
+      "hizb": 48
+    },
+    {
+      "page": 480,
+      "first_surah": 41,
+      "first_ayah": 29,
+      "last_surah": 41,
+      "last_ayah": 37,
+      "juz": 24,
+      "hizb": 48
+    },
+    {
+      "page": 481,
+      "first_surah": 41,
+      "first_ayah": 38,
+      "last_surah": 41,
+      "last_ayah": 45,
+      "juz": 24,
+      "hizb": 48
+    },
+    {
+      "page": 482,
+      "first_surah": 41,
+      "first_ayah": 46,
+      "last_surah": 41,
+      "last_ayah": 53,
+      "juz": 25,
+      "hizb": 49
+    },
+    {
+      "page": 483,
+      "first_surah": 42,
+      "first_ayah": 1,
+      "last_surah": 42,
+      "last_ayah": 8,
+      "juz": 25,
+      "hizb": 49
+    },
+    {
+      "page": 484,
+      "first_surah": 42,
+      "first_ayah": 9,
+      "last_surah": 42,
+      "last_ayah": 13,
+      "juz": 25,
+      "hizb": 49
+    },
+    {
+      "page": 485,
+      "first_surah": 42,
+      "first_ayah": 14,
+      "last_surah": 42,
+      "last_ayah": 20,
+      "juz": 25,
+      "hizb": 49
+    },
+    {
+      "page": 486,
+      "first_surah": 42,
+      "first_ayah": 21,
+      "last_surah": 42,
+      "last_ayah": 29,
+      "juz": 25,
+      "hizb": 49
+    },
+    {
+      "page": 487,
+      "first_surah": 42,
+      "first_ayah": 30,
+      "last_surah": 42,
+      "last_ayah": 41,
+      "juz": 25,
+      "hizb": 49
+    },
+    {
+      "page": 488,
+      "first_surah": 42,
+      "first_ayah": 42,
+      "last_surah": 42,
+      "last_ayah": 48,
+      "juz": 25,
+      "hizb": 49
+    },
+    {
+      "page": 489,
+      "first_surah": 42,
+      "first_ayah": 49,
+      "last_surah": 43,
+      "last_ayah": 9,
+      "juz": 25,
+      "hizb": 49
+    },
+    {
+      "page": 490,
+      "first_surah": 43,
+      "first_ayah": 10,
+      "last_surah": 43,
+      "last_ayah": 21,
+      "juz": 25,
+      "hizb": 49
+    },
+    {
+      "page": 491,
+      "first_surah": 43,
+      "first_ayah": 22,
+      "last_surah": 43,
+      "last_ayah": 32,
+      "juz": 25,
+      "hizb": 49
+    },
+    {
+      "page": 492,
+      "first_surah": 43,
+      "first_ayah": 33,
+      "last_surah": 43,
+      "last_ayah": 46,
+      "juz": 25,
+      "hizb": 50
+    },
+    {
+      "page": 493,
+      "first_surah": 43,
+      "first_ayah": 47,
+      "last_surah": 43,
+      "last_ayah": 60,
+      "juz": 25,
+      "hizb": 50
+    },
+    {
+      "page": 494,
+      "first_surah": 43,
+      "first_ayah": 61,
+      "last_surah": 43,
+      "last_ayah": 73,
+      "juz": 25,
+      "hizb": 50
+    },
+    {
+      "page": 495,
+      "first_surah": 43,
+      "first_ayah": 74,
+      "last_surah": 43,
+      "last_ayah": 89,
+      "juz": 25,
+      "hizb": 50
+    },
+    {
+      "page": 496,
+      "first_surah": 44,
+      "first_ayah": 1,
+      "last_surah": 44,
+      "last_ayah": 17,
+      "juz": 25,
+      "hizb": 50
+    },
+    {
+      "page": 497,
+      "first_surah": 44,
+      "first_ayah": 18,
+      "last_surah": 44,
+      "last_ayah": 37,
+      "juz": 25,
+      "hizb": 50
+    },
+    {
+      "page": 498,
+      "first_surah": 44,
+      "first_ayah": 38,
+      "last_surah": 44,
+      "last_ayah": 56,
+      "juz": 25,
+      "hizb": 50
+    },
+    {
+      "page": 499,
+      "first_surah": 45,
+      "first_ayah": 1,
+      "last_surah": 45,
+      "last_ayah": 12,
+      "juz": 25,
+      "hizb": 50
+    },
+    {
+      "page": 500,
+      "first_surah": 45,
+      "first_ayah": 13,
+      "last_surah": 45,
+      "last_ayah": 21,
+      "juz": 25,
+      "hizb": 50
+    },
+    {
+      "page": 501,
+      "first_surah": 45,
+      "first_ayah": 22,
+      "last_surah": 45,
+      "last_ayah": 31,
+      "juz": 25,
+      "hizb": 50
+    },
+    {
+      "page": 502,
+      "first_surah": 45,
+      "first_ayah": 32,
+      "last_surah": 46,
+      "last_ayah": 4,
+      "juz": 25,
+      "hizb": 50
+    },
+    {
+      "page": 503,
+      "first_surah": 46,
+      "first_ayah": 5,
+      "last_surah": 46,
+      "last_ayah": 13,
+      "juz": 26,
+      "hizb": 51
+    },
+    {
+      "page": 504,
+      "first_surah": 46,
+      "first_ayah": 14,
+      "last_surah": 46,
+      "last_ayah": 19,
+      "juz": 26,
+      "hizb": 51
+    },
+    {
+      "page": 505,
+      "first_surah": 46,
+      "first_ayah": 20,
+      "last_surah": 46,
+      "last_ayah": 27,
+      "juz": 26,
+      "hizb": 51
+    },
+    {
+      "page": 506,
+      "first_surah": 46,
+      "first_ayah": 28,
+      "last_surah": 46,
+      "last_ayah": 34,
+      "juz": 26,
+      "hizb": 51
+    },
+    {
+      "page": 507,
+      "first_surah": 47,
+      "first_ayah": 1,
+      "last_surah": 47,
+      "last_ayah": 12,
+      "juz": 26,
+      "hizb": 51
+    },
+    {
+      "page": 508,
+      "first_surah": 47,
+      "first_ayah": 13,
+      "last_surah": 47,
+      "last_ayah": 20,
+      "juz": 26,
+      "hizb": 51
+    },
+    {
+      "page": 509,
+      "first_surah": 47,
+      "first_ayah": 21,
+      "last_surah": 47,
+      "last_ayah": 30,
+      "juz": 26,
+      "hizb": 51
+    },
+    {
+      "page": 510,
+      "first_surah": 47,
+      "first_ayah": 31,
+      "last_surah": 47,
+      "last_ayah": 39,
+      "juz": 26,
+      "hizb": 51
+    },
+    {
+      "page": 511,
+      "first_surah": 48,
+      "first_ayah": 1,
+      "last_surah": 48,
+      "last_ayah": 9,
+      "juz": 26,
+      "hizb": 51
+    },
+    {
+      "page": 512,
+      "first_surah": 48,
+      "first_ayah": 10,
+      "last_surah": 48,
+      "last_ayah": 15,
+      "juz": 26,
+      "hizb": 51
+    },
+    {
+      "page": 513,
+      "first_surah": 48,
+      "first_ayah": 16,
+      "last_surah": 48,
+      "last_ayah": 23,
+      "juz": 26,
+      "hizb": 51
+    },
+    {
+      "page": 514,
+      "first_surah": 48,
+      "first_ayah": 24,
+      "last_surah": 48,
+      "last_ayah": 28,
+      "juz": 26,
+      "hizb": 52
+    },
+    {
+      "page": 515,
+      "first_surah": 48,
+      "first_ayah": 29,
+      "last_surah": 49,
+      "last_ayah": 4,
+      "juz": 26,
+      "hizb": 52
+    },
+    {
+      "page": 516,
+      "first_surah": 49,
+      "first_ayah": 5,
+      "last_surah": 49,
+      "last_ayah": 11,
+      "juz": 26,
+      "hizb": 52
+    },
+    {
+      "page": 517,
+      "first_surah": 49,
+      "first_ayah": 12,
+      "last_surah": 49,
+      "last_ayah": 18,
+      "juz": 26,
+      "hizb": 52
+    },
+    {
+      "page": 518,
+      "first_surah": 50,
+      "first_ayah": 1,
+      "last_surah": 50,
+      "last_ayah": 15,
+      "juz": 26,
+      "hizb": 52
+    },
+    {
+      "page": 519,
+      "first_surah": 50,
+      "first_ayah": 16,
+      "last_surah": 50,
+      "last_ayah": 35,
+      "juz": 26,
+      "hizb": 52
+    },
+    {
+      "page": 520,
+      "first_surah": 50,
+      "first_ayah": 36,
+      "last_surah": 51,
+      "last_ayah": 6,
+      "juz": 26,
+      "hizb": 52
+    },
+    {
+      "page": 521,
+      "first_surah": 51,
+      "first_ayah": 7,
+      "last_surah": 51,
+      "last_ayah": 30,
+      "juz": 26,
+      "hizb": 52
+    },
+    {
+      "page": 522,
+      "first_surah": 51,
+      "first_ayah": 31,
+      "last_surah": 51,
+      "last_ayah": 51,
+      "juz": 27,
+      "hizb": 53
+    },
+    {
+      "page": 523,
+      "first_surah": 51,
+      "first_ayah": 52,
+      "last_surah": 52,
+      "last_ayah": 12,
+      "juz": 27,
+      "hizb": 53
+    },
+    {
+      "page": 524,
+      "first_surah": 52,
+      "first_ayah": 13,
+      "last_surah": 52,
+      "last_ayah": 29,
+      "juz": 27,
+      "hizb": 53
+    },
+    {
+      "page": 525,
+      "first_surah": 52,
+      "first_ayah": 30,
+      "last_surah": 52,
+      "last_ayah": 47,
+      "juz": 27,
+      "hizb": 53
+    },
+    {
+      "page": 526,
+      "first_surah": 53,
+      "first_ayah": 1,
+      "last_surah": 53,
+      "last_ayah": 26,
+      "juz": 27,
+      "hizb": 53
+    },
+    {
+      "page": 527,
+      "first_surah": 53,
+      "first_ayah": 27,
+      "last_surah": 53,
+      "last_ayah": 43,
+      "juz": 27,
+      "hizb": 53
+    },
+    {
+      "page": 528,
+      "first_surah": 53,
+      "first_ayah": 44,
+      "last_surah": 54,
+      "last_ayah": 6,
+      "juz": 27,
+      "hizb": 53
+    },
+    {
+      "page": 529,
+      "first_surah": 54,
+      "first_ayah": 7,
+      "last_surah": 54,
+      "last_ayah": 27,
+      "juz": 27,
+      "hizb": 53
+    },
+    {
+      "page": 530,
+      "first_surah": 54,
+      "first_ayah": 28,
+      "last_surah": 54,
+      "last_ayah": 49,
+      "juz": 27,
+      "hizb": 53
+    },
+    {
+      "page": 531,
+      "first_surah": 54,
+      "first_ayah": 50,
+      "last_surah": 55,
+      "last_ayah": 16,
+      "juz": 27,
+      "hizb": 53
+    },
+    {
+      "page": 532,
+      "first_surah": 55,
+      "first_ayah": 17,
+      "last_surah": 55,
+      "last_ayah": 40,
+      "juz": 27,
+      "hizb": 54
+    },
+    {
+      "page": 533,
+      "first_surah": 55,
+      "first_ayah": 41,
+      "last_surah": 55,
+      "last_ayah": 68,
+      "juz": 27,
+      "hizb": 54
+    },
+    {
+      "page": 534,
+      "first_surah": 55,
+      "first_ayah": 69,
+      "last_surah": 56,
+      "last_ayah": 18,
+      "juz": 27,
+      "hizb": 54
+    },
+    {
+      "page": 535,
+      "first_surah": 56,
+      "first_ayah": 19,
+      "last_surah": 56,
+      "last_ayah": 53,
+      "juz": 27,
+      "hizb": 54
+    },
+    {
+      "page": 536,
+      "first_surah": 56,
+      "first_ayah": 54,
+      "last_surah": 56,
+      "last_ayah": 79,
+      "juz": 27,
+      "hizb": 54
+    },
+    {
+      "page": 537,
+      "first_surah": 56,
+      "first_ayah": 80,
+      "last_surah": 57,
+      "last_ayah": 3,
+      "juz": 27,
+      "hizb": 54
+    },
+    {
+      "page": 538,
+      "first_surah": 57,
+      "first_ayah": 4,
+      "last_surah": 57,
+      "last_ayah": 11,
+      "juz": 27,
+      "hizb": 54
+    },
+    {
+      "page": 539,
+      "first_surah": 57,
+      "first_ayah": 12,
+      "last_surah": 57,
+      "last_ayah": 17,
+      "juz": 27,
+      "hizb": 54
+    },
+    {
+      "page": 540,
+      "first_surah": 57,
+      "first_ayah": 18,
+      "last_surah": 57,
+      "last_ayah": 23,
+      "juz": 27,
+      "hizb": 54
+    },
+    {
+      "page": 541,
+      "first_surah": 57,
+      "first_ayah": 24,
+      "last_surah": 57,
+      "last_ayah": 28,
+      "juz": 27,
+      "hizb": 54
+    },
+    {
+      "page": 542,
+      "first_surah": 58,
+      "first_ayah": 1,
+      "last_surah": 58,
+      "last_ayah": 6,
+      "juz": 28,
+      "hizb": 55
+    },
+    {
+      "page": 543,
+      "first_surah": 58,
+      "first_ayah": 7,
+      "last_surah": 58,
+      "last_ayah": 11,
+      "juz": 28,
+      "hizb": 55
+    },
+    {
+      "page": 544,
+      "first_surah": 58,
+      "first_ayah": 12,
+      "last_surah": 58,
+      "last_ayah": 20,
+      "juz": 28,
+      "hizb": 55
+    },
+    {
+      "page": 545,
+      "first_surah": 58,
+      "first_ayah": 21,
+      "last_surah": 59,
+      "last_ayah": 3,
+      "juz": 28,
+      "hizb": 55
+    },
+    {
+      "page": 546,
+      "first_surah": 59,
+      "first_ayah": 4,
+      "last_surah": 59,
+      "last_ayah": 9,
+      "juz": 28,
+      "hizb": 55
+    },
+    {
+      "page": 547,
+      "first_surah": 59,
+      "first_ayah": 10,
+      "last_surah": 59,
+      "last_ayah": 16,
+      "juz": 28,
+      "hizb": 55
+    },
+    {
+      "page": 548,
+      "first_surah": 59,
+      "first_ayah": 17,
+      "last_surah": 59,
+      "last_ayah": 24,
+      "juz": 28,
+      "hizb": 55
+    },
+    {
+      "page": 549,
+      "first_surah": 60,
+      "first_ayah": 1,
+      "last_surah": 60,
+      "last_ayah": 5,
+      "juz": 28,
+      "hizb": 55
+    },
+    {
+      "page": 550,
+      "first_surah": 60,
+      "first_ayah": 6,
+      "last_surah": 60,
+      "last_ayah": 11,
+      "juz": 28,
+      "hizb": 55
+    },
+    {
+      "page": 551,
+      "first_surah": 60,
+      "first_ayah": 12,
+      "last_surah": 61,
+      "last_ayah": 5,
+      "juz": 28,
+      "hizb": 55
+    },
+    {
+      "page": 552,
+      "first_surah": 61,
+      "first_ayah": 6,
+      "last_surah": 61,
+      "last_ayah": 14,
+      "juz": 28,
+      "hizb": 55
+    },
+    {
+      "page": 553,
+      "first_surah": 62,
+      "first_ayah": 1,
+      "last_surah": 62,
+      "last_ayah": 8,
+      "juz": 28,
+      "hizb": 56
+    },
+    {
+      "page": 554,
+      "first_surah": 62,
+      "first_ayah": 9,
+      "last_surah": 63,
+      "last_ayah": 4,
+      "juz": 28,
+      "hizb": 56
+    },
+    {
+      "page": 555,
+      "first_surah": 63,
+      "first_ayah": 5,
+      "last_surah": 63,
+      "last_ayah": 11,
+      "juz": 28,
+      "hizb": 56
+    },
+    {
+      "page": 556,
+      "first_surah": 64,
+      "first_ayah": 1,
+      "last_surah": 64,
+      "last_ayah": 9,
+      "juz": 28,
+      "hizb": 56
+    },
+    {
+      "page": 557,
+      "first_surah": 64,
+      "first_ayah": 10,
+      "last_surah": 64,
+      "last_ayah": 18,
+      "juz": 28,
+      "hizb": 56
+    },
+    {
+      "page": 558,
+      "first_surah": 65,
+      "first_ayah": 1,
+      "last_surah": 65,
+      "last_ayah": 5,
+      "juz": 28,
+      "hizb": 56
+    },
+    {
+      "page": 559,
+      "first_surah": 65,
+      "first_ayah": 6,
+      "last_surah": 65,
+      "last_ayah": 12,
+      "juz": 28,
+      "hizb": 56
+    },
+    {
+      "page": 560,
+      "first_surah": 66,
+      "first_ayah": 1,
+      "last_surah": 66,
+      "last_ayah": 7,
+      "juz": 28,
+      "hizb": 56
+    },
+    {
+      "page": 561,
+      "first_surah": 66,
+      "first_ayah": 8,
+      "last_surah": 66,
+      "last_ayah": 12,
+      "juz": 28,
+      "hizb": 56
+    },
+    {
+      "page": 562,
+      "first_surah": 67,
+      "first_ayah": 1,
+      "last_surah": 67,
+      "last_ayah": 13,
+      "juz": 29,
+      "hizb": 57
+    },
+    {
+      "page": 563,
+      "first_surah": 67,
+      "first_ayah": 14,
+      "last_surah": 67,
+      "last_ayah": 27,
+      "juz": 29,
+      "hizb": 57
+    },
+    {
+      "page": 564,
+      "first_surah": 67,
+      "first_ayah": 28,
+      "last_surah": 68,
+      "last_ayah": 16,
+      "juz": 29,
+      "hizb": 57
+    },
+    {
+      "page": 565,
+      "first_surah": 68,
+      "first_ayah": 17,
+      "last_surah": 68,
+      "last_ayah": 42,
+      "juz": 29,
+      "hizb": 57
+    },
+    {
+      "page": 566,
+      "first_surah": 68,
+      "first_ayah": 43,
+      "last_surah": 69,
+      "last_ayah": 7,
+      "juz": 29,
+      "hizb": 57
+    },
+    {
+      "page": 567,
+      "first_surah": 69,
+      "first_ayah": 8,
+      "last_surah": 69,
+      "last_ayah": 35,
+      "juz": 29,
+      "hizb": 57
+    },
+    {
+      "page": 568,
+      "first_surah": 69,
+      "first_ayah": 36,
+      "last_surah": 70,
+      "last_ayah": 10,
+      "juz": 29,
+      "hizb": 57
+    },
+    {
+      "page": 569,
+      "first_surah": 70,
+      "first_ayah": 11,
+      "last_surah": 70,
+      "last_ayah": 40,
+      "juz": 29,
+      "hizb": 57
+    },
+    {
+      "page": 570,
+      "first_surah": 70,
+      "first_ayah": 41,
+      "last_surah": 71,
+      "last_ayah": 10,
+      "juz": 29,
+      "hizb": 57
+    },
+    {
+      "page": 571,
+      "first_surah": 71,
+      "first_ayah": 11,
+      "last_surah": 71,
+      "last_ayah": 30,
+      "juz": 29,
+      "hizb": 57
+    },
+    {
+      "page": 572,
+      "first_surah": 72,
+      "first_ayah": 1,
+      "last_surah": 72,
+      "last_ayah": 13,
+      "juz": 29,
+      "hizb": 58
+    },
+    {
+      "page": 573,
+      "first_surah": 72,
+      "first_ayah": 14,
+      "last_surah": 72,
+      "last_ayah": 28,
+      "juz": 29,
+      "hizb": 58
+    },
+    {
+      "page": 574,
+      "first_surah": 73,
+      "first_ayah": 1,
+      "last_surah": 73,
+      "last_ayah": 17,
+      "juz": 29,
+      "hizb": 58
+    },
+    {
+      "page": 575,
+      "first_surah": 73,
+      "first_ayah": 18,
+      "last_surah": 74,
+      "last_ayah": 18,
+      "juz": 29,
+      "hizb": 58
+    },
+    {
+      "page": 576,
+      "first_surah": 74,
+      "first_ayah": 19,
+      "last_surah": 74,
+      "last_ayah": 46,
+      "juz": 29,
+      "hizb": 58
+    },
+    {
+      "page": 577,
+      "first_surah": 74,
+      "first_ayah": 47,
+      "last_surah": 75,
+      "last_ayah": 18,
+      "juz": 29,
+      "hizb": 58
+    },
+    {
+      "page": 578,
+      "first_surah": 75,
+      "first_ayah": 19,
+      "last_surah": 76,
+      "last_ayah": 5,
+      "juz": 29,
+      "hizb": 58
+    },
+    {
+      "page": 579,
+      "first_surah": 76,
+      "first_ayah": 6,
+      "last_surah": 76,
+      "last_ayah": 25,
+      "juz": 29,
+      "hizb": 58
+    },
+    {
+      "page": 580,
+      "first_surah": 76,
+      "first_ayah": 26,
+      "last_surah": 77,
+      "last_ayah": 19,
+      "juz": 29,
+      "hizb": 58
+    },
+    {
+      "page": 581,
+      "first_surah": 77,
+      "first_ayah": 20,
+      "last_surah": 77,
+      "last_ayah": 50,
+      "juz": 29,
+      "hizb": 58
+    },
+    {
+      "page": 582,
+      "first_surah": 78,
+      "first_ayah": 1,
+      "last_surah": 78,
+      "last_ayah": 30,
+      "juz": 30,
+      "hizb": 59
+    },
+    {
+      "page": 583,
+      "first_surah": 78,
+      "first_ayah": 31,
+      "last_surah": 79,
+      "last_ayah": 16,
+      "juz": 30,
+      "hizb": 59
+    },
+    {
+      "page": 584,
+      "first_surah": 79,
+      "first_ayah": 17,
+      "last_surah": 79,
+      "last_ayah": 45,
+      "juz": 30,
+      "hizb": 59
+    },
+    {
+      "page": 585,
+      "first_surah": 80,
+      "first_ayah": 1,
+      "last_surah": 80,
+      "last_ayah": 40,
+      "juz": 30,
+      "hizb": 59
+    },
+    {
+      "page": 586,
+      "first_surah": 80,
+      "first_ayah": 41,
+      "last_surah": 81,
+      "last_ayah": 29,
+      "juz": 30,
+      "hizb": 59
+    },
+    {
+      "page": 587,
+      "first_surah": 82,
+      "first_ayah": 1,
+      "last_surah": 83,
+      "last_ayah": 4,
+      "juz": 30,
+      "hizb": 59
+    },
+    {
+      "page": 588,
+      "first_surah": 83,
+      "first_ayah": 5,
+      "last_surah": 83,
+      "last_ayah": 33,
+      "juz": 30,
+      "hizb": 59
+    },
+    {
+      "page": 589,
+      "first_surah": 83,
+      "first_ayah": 34,
+      "last_surah": 84,
+      "last_ayah": 24,
+      "juz": 30,
+      "hizb": 59
+    },
+    {
+      "page": 590,
+      "first_surah": 84,
+      "first_ayah": 25,
+      "last_surah": 85,
+      "last_ayah": 22,
+      "juz": 30,
+      "hizb": 59
+    },
+    {
+      "page": 591,
+      "first_surah": 86,
+      "first_ayah": 1,
+      "last_surah": 87,
+      "last_ayah": 10,
+      "juz": 30,
+      "hizb": 59
+    },
+    {
+      "page": 592,
+      "first_surah": 87,
+      "first_ayah": 11,
+      "last_surah": 88,
+      "last_ayah": 22,
+      "juz": 30,
+      "hizb": 60
+    },
+    {
+      "page": 593,
+      "first_surah": 88,
+      "first_ayah": 23,
+      "last_surah": 89,
+      "last_ayah": 24,
+      "juz": 30,
+      "hizb": 60
+    },
+    {
+      "page": 594,
+      "first_surah": 89,
+      "first_ayah": 25,
+      "last_surah": 90,
+      "last_ayah": 18,
+      "juz": 30,
+      "hizb": 60
+    },
+    {
+      "page": 595,
+      "first_surah": 90,
+      "first_ayah": 19,
+      "last_surah": 92,
+      "last_ayah": 9,
+      "juz": 30,
+      "hizb": 60
+    },
+    {
+      "page": 596,
+      "first_surah": 92,
+      "first_ayah": 10,
+      "last_surah": 94,
+      "last_ayah": 2,
+      "juz": 30,
+      "hizb": 60
+    },
+    {
+      "page": 597,
+      "first_surah": 94,
+      "first_ayah": 3,
+      "last_surah": 96,
+      "last_ayah": 12,
+      "juz": 30,
+      "hizb": 60
+    },
+    {
+      "page": 598,
+      "first_surah": 96,
+      "first_ayah": 13,
+      "last_surah": 98,
+      "last_ayah": 5,
+      "juz": 30,
+      "hizb": 60
+    },
+    {
+      "page": 599,
+      "first_surah": 98,
+      "first_ayah": 6,
+      "last_surah": 100,
+      "last_ayah": 5,
+      "juz": 30,
+      "hizb": 60
+    },
+    {
+      "page": 600,
+      "first_surah": 100,
+      "first_ayah": 6,
+      "last_surah": 102,
+      "last_ayah": 8,
+      "juz": 30,
+      "hizb": 60
+    },
+    {
+      "page": 601,
+      "first_surah": 103,
+      "first_ayah": 1,
+      "last_surah": 105,
+      "last_ayah": 5,
+      "juz": 30,
+      "hizb": 60
+    },
+    {
+      "page": 602,
+      "first_surah": 106,
+      "first_ayah": 1,
+      "last_surah": 108,
+      "last_ayah": 3,
+      "juz": 30,
+      "hizb": 60
+    },
+    {
+      "page": 603,
+      "first_surah": 109,
+      "first_ayah": 1,
+      "last_surah": 111,
+      "last_ayah": 5,
+      "juz": 30,
+      "hizb": 60
+    },
+    {
+      "page": 604,
+      "first_surah": 112,
+      "first_ayah": 1,
+      "last_surah": 114,
+      "last_ayah": 6,
+      "juz": 30,
+      "hizb": 60
+    }
+  ]
+}
